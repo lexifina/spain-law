@@ -12,7 +12,7 @@
 
 3. La letra d) del apartado segundo del artículo 16 de la Ley 28/1998, de 13 de julio, de Venta a Plazos de Bienes Muebles, quedará redactada en los siguientes términos:
 
-"d) Cuando el deudor no pagare la cantidad exigida ni entregare los bienes para la enajenación en pública subasta a que se refiere la letra anterior, el acreedor podrá reclamar del tribunal competente la tutela sumaria de su derecho, mediante el ejercicio de las acciones previstas en los números 10.o y 11.o del apartado primero del artículo 250 de la Ley de Enjuiciamiento Civil."
+"d) Cuando el deudor no pagare la cantidad exigida ni entregare los bienes para la enajenación en pública subasta a que se refiere la letra anterior, el acreedor podrá reclamar del tribunal competente la tutela sumaria de su derecho, mediante el ejercicio de las acciones previstas en los números 10.º y 11.º del apartado primero del artículo 250 de la Ley de Enjuiciamiento Civil."
 
 4. El apartado segundo de la disposición adicional primera de la Ley 28/1998, de 13 de julio, de Venta a Plazos de Bienes Muebles, quedará redactado en los siguientes términos:
 
