@@ -122,6 +122,6 @@ Circular del Banco de España 4/2010: Circular 4/2010, de 30 de julio, del Banco
 
 Circular del Banco de España 2/2014: Circular 2/2014, de 31 de enero, del Banco de España, sobre el ejercicio de diversas opciones regulatorias contenidas en el Reglamento (UE) n.º 575/2013 del Parlamento Europeo y del Consejo, de 26 de junio de 2013, sobre los requisitos prudenciales de las entidades de crédito y las empresas de inversión, y por el que se modifica el Reglamento (UE) n.º 648/2012.
 
-> Se modifcan los acrónimos y abreviaturas por la norma primera.1 de la Circular 3/2022, de 30 de marzo. Ref. BOE-A-2022-5524#np
+> Se modifican los acrónimos y abreviaturas por la norma primera.1 de la Circular 3/2022, de 30 de marzo. Ref. BOE-A-2022-5524#np
 
 > Redactado conforme a la corrección de errores publicada en BOE núm. 156, de 30 de junio de 2022. Ref. BOE-A-2022-10810
