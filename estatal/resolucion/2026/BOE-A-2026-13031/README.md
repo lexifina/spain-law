@@ -15,6 +15,8 @@ Texto consolidado de carácter meramente informativo. Basado en datos de la Agen
 - [Segundo](se.md)
 - [Tercero](te.md)
 - [Cuarto](cu.md)
+- [Sexto](se-2.md)
+- [Séptimo](se-3.md)
 - [Octavo](oc.md)
 - [Noveno](no.md)
 - [Décimo](de.md)
