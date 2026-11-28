@@ -71,8 +71,10 @@
 
 | Niveles | Número de plazas judiciales a las que presta servicio el Servicio Común |
 | --- | --- |
-| I | Más de 8. |
+| I | Audiencias Provinciales y servicios que atiendan a más de 8. |
 | II | De 8 o menos. |
+
+> Se modifica el apartado 8 por el art. único.6 del Real Decreto 1039/2026, de 25 de noviembre. Ref. BOE-A-2026-24911
 
 > Se modifican los apartados 3 y 4 y se añaden los apartados 5 al 8 por la disposición final 4.3 del Real Decreto 530/2025, de 24 de junio. Ref. BOE-A-2025-12861#df-4
 
