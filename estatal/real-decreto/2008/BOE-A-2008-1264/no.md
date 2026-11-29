@@ -1,0 +1,1 @@
+Norma derogada, con efectos de 29 de noviembre de 2026, excepto su art. 26, que conservará su vigencia en los términos de la normativa aplicable, según establece la disposición derogatoria única.1.a) del Real Decreto 954/2026, de 4 de noviembre. Ref. BOE-A-2026-23384#dd
