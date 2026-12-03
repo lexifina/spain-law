@@ -6,18 +6,19 @@
 
 Cómo supervisa global-law todos los países: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Esta página hace lo mismo solo para España: cada vez que se lee una fuente oficial, cuándo y qué resultó (normas añadidas, modificadas y retiradas). La forma legible por máquina está en [data/checks/](../data/checks/) (JSON Lines, esquema `lexifina-check/1`), en `git log` como commits `Kind: check`, y mes a mes en [checks/](checks/).
 
-**Última comprobación:** 2026-12-02 06:16 UTC, Legislación consolidada del BOE, normas estatales (datos abiertos): 1134 direcciones leídas; 0 añadidas, 29 modificadas, 2 retiradas; cambios encontrados; 86 sin publicar, 0 de ellas sin motivo. Avisos: `publish-lag`, `audit-disagrees`.
+**Última comprobación:** 2026-12-03 06:17 UTC, Legislación consolidada del BOE, normas estatales (datos abiertos): 1120 direcciones leídas; 0 añadidas, 7 modificadas, 0 retiradas; cambios encontrados; 86 sin publicar, 0 de ellas sin motivo. Avisos: `publish-lag`.
 
 ## Fuentes
 
 | Fuente | Carpetas | Frecuencia | Última comprobación correcta | Último resultado | Estado |
 | --- | --- | --- | --- | --- | --- |
-| [Legislación consolidada del BOE, normas estatales (datos abiertos)](https://www.boe.es/datosabiertos/api/api.php) | `estatal/` | diaria | 2026-12-02 06:16 UTC | cambios encontrados | vigilada |
+| [Legislación consolidada del BOE, normas estatales (datos abiertos)](https://www.boe.es/datosabiertos/api/api.php) | `estatal/` | diaria | 2026-12-03 06:17 UTC | cambios encontrados | vigilada |
 
 ## Los últimos 30 días
 
 | Inicio (UTC) | Fuente | Leídas | Añadidas | Modificadas | Retiradas | Sin publicar (sin motivo) | Resultado | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-03 05:28](checks/2026-12.md#es-boe-estatal-20261203t052858z) | boe-estatal | 1120 | 0 | 7 | 0 | 86 (0) | cambios encontrados `publish-lag` | [2](https://github.com/lexifina/spain-law/compare/1488adbe5d5d...ff13c91c0d88) |
 | [2026-12-02 05:26](checks/2026-12.md#es-boe-estatal-20261202t052654z) | boe-estatal | 1134 | 0 | 29 | 2 | 86 (0) | cambios encontrados `publish-lag` `audit-disagrees` | [9](https://github.com/lexifina/spain-law/compare/3437f74a74cc...09772c0fd7a9) |
 | [2026-12-01 05:29](checks/2026-12.md#es-boe-estatal-20261201t052956z) | boe-estatal | 1150 | 4 | 36 | 0 | 85 (0) | cambios encontrados `publish-lag` `audit-disagrees` | [14](https://github.com/lexifina/spain-law/compare/e5ccebc62911...e3089fb72d3f) |
 | [2026-11-30 05:25](checks/2026-11.md#es-boe-estatal-20261130t052549z) | boe-estatal | 1113 | 0 | 0 | 4 | 84 (0) | cambios encontrados `publish-lag` | — |
