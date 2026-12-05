@@ -58,7 +58,7 @@ c) Deben preverse fotoperíodos regulares, con una intensidad de luz adaptada a 
 
 d) Si se tienen animales albinos, la iluminación debe adaptarse para tener en cuenta su especial sensibilidad a la luz.
 
-2.3 Ruido.
+2.3 Ruido y vibraciones.
 
 a) Los niveles de ruido, incluidos los ultrasonidos, no deben afectar negativamente al bienestar animal.
 
@@ -66,13 +66,17 @@ b) Los establecimientos deben disponer de sistemas de alarma que, si son acústi
 
 c) Los locales de alojamiento deben disponer, en su caso, de materiales de aislamiento y absorción acústica.
 
-2.4 Sistemas de emergencia y de alarma.
+d) Los equipos que provocan ruido o vibraciones, como los generadores eléctricos o los sistemas de filtración, no deben afectar negativamente al bienestar de los animales acuáticos.
+
+2.4 Sistemas de alarma y planes de contingencia.
 
 a) Los establecimientos que dependan de dispositivos mecánicos o eléctricos para el control y la regulación de las condiciones ambientales deben disponer de sistemas alternativos que garanticen que sigan funcionando los servicios esenciales y los dispositivos de alumbrado de emergencia, y que eviten que los propios sistemas de alarma dejen de funcionar.
 
 b) Los sistemas de calefacción y ventilación deben disponer de dispositivos de control y de alarma.
 
 c) Deben exponerse en lugar bien visible instrucciones claras sobre las actuaciones a desarrollar en caso de emergencia.
+
+d) Se debe disponer de planes eficaces de contingencia para garantizar la salud y el bienestar de los animales ante el eventual fallo de algún elemento zootécnico esencial.
 
 3. Cuidados de los animales.
 
@@ -389,6 +393,8 @@ El lado más corto debe medir, como mínimo, 1,5 veces la altura a la cruz del a
 
 8. Aves. En el marco de una investigación de índole agropecuaria, cuando el objetivo del proyecto establezca que los animales se mantengan en condiciones similares a las de los animales de granjas comerciales, el alojamiento de los animales debe cumplir como mínimo las normas contempladas en Real Decreto 348/2000, de 10 de marzo, por el que se incorpora al ordenamiento jurídico la Directiva 98/58/CE, relativa a la protección de los animales en las explotaciones ganaderas, en el Real Decreto 3/2002, de 11 de enero, por el que se establecen las normas mínimas de protección de las gallinas ponedoras, y el Real Decreto 692/2010, de 20 de mayo, por el que se establecen las normas mínimas para la protección de los pollos destinados a la producción de carne y se modifica el Real Decreto 1047/1994, de 20 de mayo, relativo a las normas mínimas para la protección de terneros.
 
+Cuando se alojen aves capturadas en la naturaleza, deben respetarse los espacios mínimos disponibles especificados en los cuadros 8.1 a 8.10 siempre que el tiempo de alojamiento sea superior a 24 horas. En el caso de tiempos de alojamiento inferiores, se deben tomar medidas a fin de minimizar los riesgos para el bienestar animal.
+
 Cuadro 8.1 Gallinas
 
 Si por razones científicas no pudieran proporcionarse estas dimensiones mínimas, el experimentador debe justificar la duración del confinamiento, en consulta con el personal veterinario. En esas circunstancias, las aves pueden alojarse en recintos más pequeños, convenientemente enriquecidos, y con una superficie mínima de suelo de 0,75 m2.
@@ -472,6 +478,34 @@ Los recintos deben ser largos y estrechos (por ejemplo, 2 m por 1 m) para que la
 | Entre 13 y 20. | 2,0 | 200 | 3 |
 | Por ave adicional más allá de 20. | 0,05 |  | 1 por cada 6 aves |
 
+Cuadro 8.8 Estorninos
+
+| Tamaño del grupo | Dimensión mínima del recinto (m²) | Altura mínima (cm) | Longitud mínima del comedero por ave (cm) | Longitud mínima de la percha por ave (cm) |
+| --- | --- | --- | --- | --- |
+| Hasta 6. | 2,0 | 200 | 5 | 30 |
+| 7 a 12. | 4,0 | 200 | 5 | 30 |
+| 13 a 20. | 6,0 | 200 | 5 | 30 |
+| Por ave suplementaria entre 21 y 50. | 0,25 |  | 5 | 30 |
+| Por ave suplementaria más allá de 50. | 0,15 |  | 5 | 30 |
+
+Cuadro 8.9 Gorriones comunes
+
+| Tamaño del grupo en ausencia de barreras visuales | Tamaño del grupo en presencia de barreras visuales | Dimensión mínima del recinto (m2) | Altura mínima (cm) |
+| --- | --- | --- | --- |
+| Hasta 10. | Hasta 15. | 2,4 | 180 |
+| 11 a 20. | 16 a 35. | 4,8 | 180 |
+| 21 a 30. | 36 a 60. | 7,3 | 180 |
+| Por ave suplementaria más allá de 30. | Por ave suplementaria más allá de 60. | 0,11 |  |
+
+Cuadro 8.10 Carboneros comunes y herrerillos comunes
+
+| Tamaño del grupo | Dimensión mínima del recinto por ave (m²) | Altura mínima (cm) | Número mínimo de comederos | Longitud mínima de la percha por ave (cm) |
+| --- | --- | --- | --- | --- |
+| 1. | 3 | 180 | 1 | 100 |
+| 2-10(*) (del mismo sexo). | 1 | 180 | 2 | 40 |
+| 1 hembra + 1 macho. | 2 | 180 | 2 | 100 |
+| (*) Los grupos de un tamaño superior a diez sólo deben permitirse en el caso de que se haya concretado un plan de vigilancia con la frecuencia necesaria para detectar y mitigar la agresividad. |
+
 9. Anfibios.
 
 Cuadro 9.1 Urodelos acuáticos
@@ -483,7 +517,7 @@ Cuadro 9.1 Urodelos acuáticos
 | De más de 15 a 20. | 875 | 200 | 15 |
 | De más de 20 a 30. | 1.837,5 | 440 | 15 |
 | Más de 30. | 3.150 | 800 | 20 |
-| * Medida del extremo anterior de la cabeza a la cloaca. |
+|  |
 
 Cuadro 9.2 Anuros acuáticos*
 
@@ -550,25 +584,161 @@ Cuadro 10.2 Serpientes terrestres
 
 11.1 Suministro y calidad del agua.
 
-En todo momento debe facilitarse un suministro adecuado de agua de la calidad correcta. El flujo de agua en los sistemas de recirculación o filtrado en los tanques deber ser suficiente como para mantener los parámetros de calidad del agua en unos niveles aceptables. El agua suministrada debe filtrarse o tratarse a fin de eliminar las sustancias nocivas para los peces, cuando sea necesario. Los parámetros de calidad del agua deben situarse siempre dentro de la gama aceptable para la fisiología y la actividad normal de la especie considerada y su estadio de desarrollo. El flujo del agua debe ser adecuado para permitir a los peces nadar correctamente y mantener su comportamiento normal. Se debe conceder a los peces un tiempo adecuado para su aclimatación y adaptación a los cambios en las condiciones de la calidad del agua.
+En todo momento debe facilitarse un suministro adecuado de agua de la calidad correcta. El flujo de agua en los sistemas de recirculación o con filtrado en los viveros debe ser suficiente como para mantener los parámetros de calidad del agua en unos niveles aceptables, en función de las características del sistema zootécnico empleado, de la especie y de los requisitos inherentes a la etapa vital. El agua suministrada debe filtrarse o tratarse a fin de eliminar las sustancias nocivas para los peces, cuando sea necesario. Los parámetros de calidad del agua deben situarse siempre dentro del intervalo aceptable para la fisiología y la actividad normal de la especie considerada y su fase de desarrollo.
 
-11.2 Oxígeno, compuestos nitrogenados, pH y salinidad.
+El flujo del agua debe ser adecuado para permitir a los peces nadar correctamente y mantener su comportamiento normal. Se debe conceder a los peces un tiempo adecuado para su aclimatación y adaptación a los cambios en las condiciones de calidad del agua. Se deben tomar las medidas oportunas para minimizar los cambios bruscos en los distinto parámetros que influyen en la calidad del agua. Se debe garantizar y comprobar que el flujo y el nivel del agua sean adecuados.
 
-La concentración de oxígeno debe ser adecuada para las especies y el entorno en el que los peces se mantienen. Si resulta necesario, debe suplementarse la aireación del agua del tanque. Deben mantenerse bajas las concentraciones de los compuestos nitrogenados.
+11.2 Oxígeno, compuestos nitrogenados, dióxido de carbono, pH y salinidad.
 
-El nivel de pH debe adaptarse a las necesidades de la especie y mantenerse lo más estable posible. La salinidad debe adaptarse a las necesidades de la especie de que se trate y a la fase de la vida del pez. Cualquier cambio de salinidad debe realizarse de manera gradual.
+La concentración de oxígeno debe ser adecuada para las especies y el entorno en el que los peces se crían. Si resulta necesario, se recomienda oxigenar más el agua del vivero en función del sistema zootécnico empleado. Las concentraciones de dióxido de carbono y de los compuestos nitrogenados —amoniaco, nitrito y nitrato— deben mantenerse por debajo de niveles nocivos. La calidad del agua debe comprobarse mediante un programa de pruebas definido que tenga la frecuencia necesaria para detectar eventuales cambios en estos parámetros críticos, y en caso de detectarse cambios se deben tomar medidas para mitigarlos.
 
-11.3 Temperatura, iluminación, ruido.
+El nivel de pH debe adaptarse a las necesidades de la especie y comprobarse a fin de mantenerlo lo más estable posible. La salinidad debe adaptarse a las necesidades de la especie de que se trate y a la fase de la vida del pez. Cualquier cambio de salinidad debe realizarse de manera gradual.
 
-La temperatura debe mantenerse dentro de la gama óptima para la especie de que se trate y lo más estable posible. Cualquier cambio debe producirse de forma gradual. Debe proporcionase a los peces el fotoperíodo adecuado. El nivel de ruido debe reducirse al mínimo, y en la medida de lo posible, los aparatos que provocan ruido o vibraciones, como los generadores eléctricos o los sistemas de filtración, deben estar separados de los tanques donde se alojan los animales.
+11.3 Temperatura e iluminación.
+
+La temperatura debe mantenerse dentro del intervalo óptimo para la especie y la fase de desarrollo de los peces, y mantenerse lo más estable posible. Cualquier cambio de temperatura debe intervenir de forma gradual. Los peces deben mantenerse en el fotoperíodo adecuado.
 
 11.4 Densidad de ocupación y complejidad del entorno.
 
 La densidad de ocupación debe basarse en la totalidad de las necesidades de los peces en lo que se refiere a las condiciones del entorno, la salud y el bienestar. Los peces deben disponer de un volumen de agua suficiente para que puedan nadar normalmente, teniendo en cuenta su tamaño, edad, estado de salud y el sistema de alimentación utilizado. Debe facilitarse a los peces un enriquecimiento ambiental adecuado, como lugares para esconderse o sustrato de fondo, a menos que sus pautas de comportamiento sugieran que no es necesario.
 
-11.5 Alimentación y manejo.
+11.5 Alimentación y manipulación.
 
-Los peces se alimentarán con una dieta adecuada y en cantidad y frecuencia adecuadas. Debe prestarse una atención especial a la alimentación de las larvas cuando se pasa de alimentos vivo a dietas artificiales. El manejo de los peces debe reducirse al mínimo posible.
+Se alimentará a los peces con una dieta adecuada y con la cantidad y frecuencia adecuadas. Debe prestarse una atención especial a la alimentación de las larvas cuando se pasa de alimentos vivos a dietas artificiales. Si es necesario retirar el alimento por motivos ajenos al procedimiento (el transporte, por ejemplo), su duración debe ser lo más breve posible y se deben tener en cuenta el tamaño de los peces y la temperatura del agua.
+
+Siempre que sea posible, los peces deben manipularse sin extraerlos del agua. Se deben mantener las manipulaciones de los peces, tanto dentro como fuera del agua, en un nivel mínimo, y humedecer los equipos que vayan a entrar en contacto directo con ellos. Los peces no deben manipularse cuando la temperatura del agua se halle en uno de los límites de su intervalo de temperaturas tolerables.
+
+11.6 Peces cebra.
+
+11.6.1 Calidad del agua.
+
+Cuadro 11.1 Requisitos aplicables a los parámetros del agua en los sistemas de alojamiento de peces cebra
+
+| Parámetros del agua | Requisitos mínimo y máximo |
+| --- | --- |
+| Temperatura. | 24-29 °C |
+| Conductividad. | 150-1700 μS/cm² |
+| Dureza total. | 40-250 mg/L CaCO3 |
+| pH. | 6,5-8 |
+| Compuestos nitrogenados. | NH3/NH4+< 0,1(*), NO2- < 0,3 mg/L, NO3- < 25 mg/L |
+| Oxígeno disuelto. | > 5 mg/L |
+| (*) o inferior al límite de detección. 0,1 mg/L indica la cantidad total de amoniaco, NH3/NH4+. Esto corresponde a 0,002 mg/L de NH3 a 28 °C y un pH de 7,5.mg/L. |
+
+11.6.2 Iluminación.
+
+Durante la fase de luz, el nivel de intensidad lumínica debe mantenerse constante salvo en los breves períodos de transición de penumbra, si se utilizan. Debe haber oscuridad total durante la fase oscura.
+
+11.6.3 Densidad de ocupación y complejidad del entorno.
+
+No se utilizarán volúmenes de agua inferiores a un litro para los peces cebra adultos. La densidad de ocupación no debe superar los diez peces adultos por litro. El tamaño y la forma del vivero deben permitir a los peces desarrollar su comportamiento y actividad nadadora naturales.
+
+Se deben evitar los períodos prolongados de alojamiento individual.
+
+12. Cefalópodos.
+
+12.1 Suministro y calidad del agua.
+
+En todo momento debe facilitarse un suministro adecuado de agua de la calidad correcta.
+
+El diseño del vivero y el caudal de agua deben satisfacer las necesidades del animal, entre ellas una oxigenación adecuada en función de su tamaño, etapa vital y necesidades conductuales. La temperatura del agua, la salinidad, el pH y los niveles de compuestos nitrogenados deben ser adecuados a las necesidades de las especies y formas de vida. En caso de necesidad, se deben emplear cubiertas para evitar huidas y la introducción fortuita de cuerpos extraños.
+
+Los cefalópodos dispondrán de tiempo suficiente para su aclimatación y adaptación a los cambios en las condiciones de calidad del agua.
+
+12.2 Iluminación.
+
+La intensidad lumínica y el fotoperíodo deben adaptarse a las necesidades de las especies.
+
+12.3 Alimentación.
+
+El régimen alimenticio de los cefalópodos debe adaptarse en función de la especie, fase de desarrollo y necesidades conductuales.
+
+12.4 Enriquecimiento y manipulación.
+
+Se debe proporcionar a los cefalópodos un nivel suficiente y adecuado de estímulos físicos, cognitivos y sensoriales para permitir desarrollar una amplia gama de comportamientos inherentes a su especie. Las condiciones de alojamiento deben tener en cuenta las necesidades sociales de cada especie (es decir, sus hábitos de vida en grupo o en solitario). Siempre que sea adecuado para la especie, el vivero debe dotarse de refugios o escondites.
+
+Siempre que sea posible, los cefalópodos deben manipularse sin extraerlos del agua. Se deben mantener las manipulaciones de los cefalópodos, tanto dentro como fuera del agua, en un nivel mínimo, y se humedecerán los equipos que vayan a entrar en contacto directo con ellos.
+
+Cuadro 12.1 Cefalópodos
+
+| Familia | Grupo | Longitud corporal (*) (cm) | Superficie de agua mínima (cm²) | Superficie de agua mínima por animal suplementario alojado en grupo (cm²) | Profundidad mínima del agua (cm) |
+| --- | --- | --- | --- | --- | --- |
+| Sepiidae. | Sepias. | Hasta 2. | 100 | 40 | 7 |
+| > 2 hasta 6. | 600 | 200 | 15 |
+| > 6 hasta 12. | 1 200 | 400 | 20 |
+| > 12. | 2 500 | 1 000 | 25 |
+| Sepiolidae. | Sepiólidos (**). | Hasta 1. | 50 | 5 | 5 |
+| > 1 hasta 3. | 120 | 50 | 8 |
+| > 3. | 150 | 100 | 12 |
+| Loliginidae. | Calamares (***)(****). | Hasta 15. | 2 000 | 400 | 60 |
+| > 15 hasta 25. | 4 500 | 900 | 90 |
+| > 25. | 6 000 | 1 200 | 90 |
+| Octopodidae. | Pulpos (****). | Hasta 10. | 2 000 | 600 | 40 |
+| > 10 hasta 20. | 2 600 | 700 | 50 |
+| > 20. | 4 000 | 1 200 | 50 |
+| (*) Longitud del manto dorsal. (**) Grupo de hasta 40 individuos. (***) Se usarán preferentemente viveros cilíndricos. Para los viveros que no sean cilíndricos, los valores mínimos han de aumentarse en un 5 %. (****) Durante la fase juvenil y para larvaria, los calamares y pulpos deben alojarse en viveros cilíndricos con una ocupación máxima de veinte individuos recién nacidos por litro de agua, y se deben tomar medidas para limitar la interacción visual. |
+
+> Téngase en cuenta que la actualización del anexo, establecida por el art. único.8 del Real Decreto 1083/2025, de 2 de diciembre, Ref. BOE-A-2025-24547, entra en vigor el 5 de diciembre de 2026, según determina su disposición final 3.
+
+> Redacción anterior:
+
+> "2.3 Ruido.
+
+> a) Los niveles de ruido, incluidos los ultrasonidos, no deben afectar negativamente al bienestar animal.
+
+> b) Los establecimientos deben disponer de sistemas de alarma que, si son acústicos, emitan sonidos fuera del espectro audible sensible de los animales, cuando ello no interfiera con su audibilidad para los seres humanos.
+
+> c) Los locales de alojamiento deben disponer, en su caso, de materiales de aislamiento y absorción acústica.
+
+> 2.4 Sistemas de emergencia y de alarma.
+
+> a) Los establecimientos que dependan de dispositivos mecánicos o eléctricos para el control y la regulación de las condiciones ambientales deben disponer de sistemas alternativos que garanticen que sigan funcionando los servicios esenciales y los dispositivos de alumbrado de emergencia, y que eviten que los propios sistemas de alarma dejen de funcionar.
+
+> b) Los sistemas de calefacción y ventilación deben disponer de dispositivos de control y de alarma.
+
+> c) Deben exponerse en lugar bien visible instrucciones claras sobre las actuaciones a desarrollar en caso de emergencia."
+
+> "8. Aves. En el marco de una investigación de índole agropecuaria, cuando el objetivo del proyecto establezca que los animales se mantengan en condiciones similares a las de los animales de granjas comerciales, el alojamiento de los animales debe cumplir como mínimo las normas contempladas en Real Decreto 348/2000, de 10 de marzo, por el que se incorpora al ordenamiento jurídico la Directiva 98/58/CE, relativa a la protección de los animales en las explotaciones ganaderas, en el Real Decreto 3/2002, de 11 de enero, por el que se establecen las normas mínimas de protección de las gallinas ponedoras, y el Real Decreto 692/2010, de 20 de mayo, por el que se establecen las normas mínimas para la protección de los pollos destinados a la producción de carne y se modifica el Real Decreto 1047/1994, de 20 de mayo, relativo a las normas mínimas para la protección de terneros.
+
+> Cuadro 8.1 Gallinas
+
+> [...]
+
+> Cuadro 8.7 Diamantes mandarín
+
+> Los recintos deben ser largos y estrechos (por ejemplo, 2 m por 1 m) para que las aves puedan realizar vuelos breves. Para la realización de estudios de reproducción, pueden alojarse parejas en recintos más pequeños, adecuadamente enriquecidos, con una superficie mínima de suelo de 0,5 m2 y una altura mínima de 40 cm. El experimentador debe justificar la duración del confinamiento, en consulta con el personal veterinario.
+
+> | Tamaño del grupo | Dimensión mínima del recinto (m²) | Altura mínima (cm) | Número mínimo de comederos | Fecha a que se refiere el artículo 6, apartado 2 |
+> | --- | --- | --- | --- | --- |
+> | Hasta 6. | 1,0 | 100 | 2 | 1 de enero de 2017" |
+> | Entre 7 y 12. | 1,5 | 200 | 2 |
+> | Entre 13 y 20. | 2,0 | 200 | 3 |
+> | Por ave adicional más allá de 20. | 0,05 |  | 1 por cada 6 aves |
+
+> "11. Peces.
+
+> 11.1 Suministro y calidad del agua.
+
+> En todo momento debe facilitarse un suministro adecuado de agua de la calidad correcta. El flujo de agua en los sistemas de recirculación o filtrado en los tanques deber ser suficiente como para mantener los parámetros de calidad del agua en unos niveles aceptables. El agua suministrada debe filtrarse o tratarse a fin de eliminar las sustancias nocivas para los peces, cuando sea necesario. Los parámetros de calidad del agua deben situarse siempre dentro de la gama aceptable para la fisiología y la actividad normal de la especie considerada y su estadio de desarrollo. El flujo del agua debe ser adecuado para permitir a los peces nadar correctamente y mantener su comportamiento normal. Se debe conceder a los peces un tiempo adecuado para su aclimatación y adaptación a los cambios en las condiciones de la calidad del agua.
+
+> 11.2 Oxígeno, compuestos nitrogenados, pH y salinidad.
+
+> La concentración de oxígeno debe ser adecuada para las especies y el entorno en el que los peces se mantienen. Si resulta necesario, debe suplementarse la aireación del agua del tanque. Deben mantenerse bajas las concentraciones de los compuestos nitrogenados.
+
+> El nivel de pH debe adaptarse a las necesidades de la especie y mantenerse lo más estable posible. La salinidad debe adaptarse a las necesidades de la especie de que se trate y a la fase de la vida del pez. Cualquier cambio de salinidad debe realizarse de manera gradual.
+
+> 11.3 Temperatura, iluminación, ruido.
+
+> La temperatura debe mantenerse dentro de la gama óptima para la especie de que se trate y lo más estable posible. Cualquier cambio debe producirse de forma gradual. Debe proporcionase a los peces el fotoperíodo adecuado. El nivel de ruido debe reducirse al mínimo, y en la medida de lo posible, los aparatos que provocan ruido o vibraciones, como los generadores eléctricos o los sistemas de filtración, deben estar separados de los tanques donde se alojan los animales.
+
+> 11.4 Densidad de ocupación y complejidad del entorno.
+
+> La densidad de ocupación debe basarse en la totalidad de las necesidades de los peces en lo que se refiere a las condiciones del entorno, la salud y el bienestar. Los peces deben disponer de un volumen de agua suficiente para que puedan nadar normalmente, teniendo en cuenta su tamaño, edad, estado de salud y el sistema de alimentación utilizado. Debe facilitarse a los peces un enriquecimiento ambiental adecuado, como lugares para esconderse o sustrato de fondo, a menos que sus pautas de comportamiento sugieran que no es necesario.
+
+> 11.5 Alimentación y manejo.
+
+> Los peces se alimentarán con una dieta adecuada y en cantidad y frecuencia adecuadas. Debe prestarse una atención especial a la alimentación de las larvas cuando se pasa de alimentos vivo a dietas artificiales. El manejo de los peces debe reducirse al mínimo posible."
+
+> Se modifican los apartados 2.3, 2.4, 8, 11 y añade un 12, con efectos de 5 de diciembre de 2026, por el art. único.8 del Real Decreto 118/2021, de 23 de febrero. Ref. BOE-A-2021-2845
 
 > Se modifica el Cuadro 1.1 de la sección B por el art. único.4 del Real Decreto 1386/2018, de 19 de noviembre. Ref. BOE-A-2018-15797
 
