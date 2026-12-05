@@ -10,9 +10,9 @@
 
 ![imagen](https://www.boe.es/datos/imagenes/disp/2026/152/13573_17148183_4.png)
 
-![imagen](https://www.boe.es/datos/imagenes/disp/2026/152/13573_17148183_5.png)
+![imagen](https://www.boe.es/datos/imagenes/disp/2026/301/25479_17757145_1.png)
 
-![imagen](https://www.boe.es/datos/imagenes/disp/2026/152/13573_17148183_6.png)
+![imagen](https://www.boe.es/datos/imagenes/disp/2026/301/25479_17757145_2.png)
 
 ![imagen](https://www.boe.es/datos/imagenes/disp/2019/314/18751_4933.png)
 
@@ -21,6 +21,8 @@
 ![imagen](https://www.boe.es/datos/imagenes/disp/2024/27/1772_14029780_4.png)
 
 ![imagen](https://www.boe.es/datos/imagenes/disp/2024/27/1772_14029780_5.png)
+
+> Se sustituye el anexo de "desglose de gastos deducibles de inmuebles arrendados o subarrendados" del modelo 210 por el que figura como anexo de la Orden HAC/1310/2026, de 27 de noviembre. Ref. BOE-A-2026-25479
 
 > Se sustituye el modelo 210 de autoliquidación por el que figura como anexo de la Orden HAC/623/2026, de 12 de junio, según establece su art. 1.5. Ref. BOE-A-2026-13573
 
