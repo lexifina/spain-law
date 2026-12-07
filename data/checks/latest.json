@@ -1,14 +1,12 @@
 {
- "generated": "2026-12-06T06:47:20Z",
+ "generated": "2026-12-07T06:35:07Z",
  "latest": {
   "boe-estatal|spain/national/acts": {
    "attempt": 1,
    "audit": {
-    "examples": [
-     "BOE-A-2022-10557: 2 of 56 blocks of the page not found here; 349 of 217051 letters here not on the page as such"
-    ],
-    "match_neither": 1,
-    "match_new": 7,
+    "examples": [],
+    "match_neither": 0,
+    "match_new": 8,
     "match_old": 0,
     "method": "the BOE's consolidated-text page (www.boe.es/buscar/act.php?id=<id>, HTML, the text as the BOE publishes it for readers) read for norms published or read this check, and compared with the files at the tip, letters and digits: every block of the page found in the files, and at most 3% of the files' letters not on the page as such (heading blocks the XML keeps and the page no longer shows)",
     "sampled": 8,
@@ -16,71 +14,58 @@
    },
    "census": {
     "awaiting_text": 6,
-    "checked": 1097,
-    "current": 8795,
+    "checked": 1094,
+    "current": 8796,
     "gone": 0,
-    "held": 8813,
-    "listed_without_text": 45,
+    "held": 8814,
+    "listed_without_text": 44,
     "newest_at_source": "BOE-A-2026-25532",
     "newest_in_repo": "BOE-A-2026-25162",
     "out_of_scope": 0,
     "pending": 18,
-    "repo": 8813,
+    "repo": 8814,
     "source_in_scope": 8878
    },
-   "check_id": "es-boe-estatal-20261206T054221Z",
-   "commits": {
-    "count": 2,
-    "from": "295825a1a666c6b434054b0d7fb53238e6de304f",
-    "to": "a7e3578ef47741decc788e56506f2ef957e099b5"
-   },
+   "check_id": "es-boe-estatal-20261207T053004Z",
+   "commits": null,
    "corpus": "spain/national/acts",
    "error": null,
-   "finished": "2026-12-06T06:31:38Z",
+   "finished": "2026-12-07T06:18:42Z",
    "flags": [
     {
      "detail": "14 norms new or updated at the BOE over 7 days ago are not here in that form after this check's update",
      "flag": "publish-lag"
-    },
-    {
-     "detail": "1 of 8 read again by a second route disagree",
-     "flag": "audit-disagrees"
     }
    ],
    "gap": 88,
-   "note": "the BOE's list of 12506 consolidated norms (8878 Estatal, 3628 Autonómico) was read once at 05:42 UTC for the 20 Spanish corpora (check es-boe-estatal-20261206T054221Z); this repository's data run to 2026-10-28; 45 norms are listed in data/acts.json without text (gaps below)",
-   "outcome": "changed",
+   "note": "the BOE's list of 12506 consolidated norms (8878 Estatal, 3628 Autonómico) was read once at 05:30 UTC for the 20 Spanish corpora (check es-boe-estatal-20261207T053004Z); this repository's data run to 2026-10-28; 44 norms are listed in data/acts.json without text (gaps below)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "BOE-A-2026-12276"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 1118,
+   "requests": 1115,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "BOE-A-1982-20820",
-     "BOE-A-2011-1638"
-    ],
+    "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-05T06:15:30Z",
    "source": "boe-estatal",
-   "started": "2026-12-06T05:42:21Z",
+   "started": "2026-12-07T05:30:04Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 7,
     "examples": [],
     "held": 7652,
-    "method": "each norm's consolidated XML read again from the BOE (api/legislacion-consolidada/id/<id>, 1099 reads, 2.5 s apart), rendered by the repository's own builder (build/boe.py), and the text in force today compared with the files at the tip of main, git blob by git blob (byte for byte); a rotating sweep reads every held norm within 7 days (1094 of 7652 swept this check)",
+    "method": "each norm's consolidated XML read again from the BOE (api/legislacion-consolidada/id/<id>, 1096 reads, 2.5 s apart), rendered by the repository's own builder (build/boe.py), and the text in force today compared with the files at the tip of main, git blob by git blob (byte for byte); a rotating sweep reads every held norm within 7 days (1094 of 7652 swept this check)",
     "ok": true,
     "swept": 1094,
     "unread": 0,
-    "versions_checked": 1097,
+    "versions_checked": 1094,
     "versions_differ": 0
    }
   }
