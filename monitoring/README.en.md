@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Spain only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-09 16:19 UTC, BOE consolidated legislation, state norms (open data): 1148 addresses read; 0 added, 38 changed, 0 removed; changes found; 88 not published, 0 of them with no reason. Flags: `publish-lag`.
+**Last check:** 2026-12-10 00:50 UTC, BOE consolidated legislation, state norms (open data): 1115 addresses read; 0 added, 0 changed, 0 removed; no change; 88 not published, 0 of them with no reason. Flags: `publish-lag`, `audit-disagrees`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [BOE consolidated legislation, state norms (open data)](https://www.boe.es/datosabiertos/api/api.php) | `estatal/` | daily | 2026-12-09 16:19 UTC | changes found | watched |
+| [BOE consolidated legislation, state norms (open data)](https://www.boe.es/datosabiertos/api/api.php) | `estatal/` | daily | 2026-12-10 00:50 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-10 00:02](checks/2026-12.md#es-boe-estatal-20261210t000218z) | boe-estatal | 1115 | 0 | 0 | 0 | 88 (0) | no change `publish-lag` `audit-disagrees` | — |
 | [2026-12-09 15:29](checks/2026-12.md#es-boe-estatal-20261209t152941z) | boe-estatal | 1148 | 0 | 38 | 0 | 88 (0) | changes found `publish-lag` | [2](https://github.com/lexifina/spain-law/compare/3fa001ac83ba...bfc51a94721e) |
 | [2026-12-08 05:31](checks/2026-12.md#es-boe-estatal-20261208t053100z) | boe-estatal | 1115 | 0 | 0 | 0 | 88 (0) | no change `publish-lag` `audit-disagrees` | — |
 | [2026-12-07 05:30](checks/2026-12.md#es-boe-estatal-20261207t053004z) | boe-estatal | 1115 | 0 | 0 | 0 | 88 (0) | no change `publish-lag` | — |
