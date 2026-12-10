@@ -83,7 +83,7 @@ Each change is credited to the norm the BOE names for it, as `BOE-A-2025-15741 (
 
 See [`LICENSE`](LICENSE). Basado en datos de la Agencia Estatal Boletín Oficial del Estado (https://www.boe.es): the texts are the BOE's consolidated texts, reused under its reuse conditions (Resolution of 27 June 2024). They are informative only; only the texts published in the «Boletín Oficial del Estado» are official and authentic. The code and documentation are CC0 1.0.
 
-No AI model wrote or changed legal text, and none runs when the history is built; the builder was written by Claude Code with Claude Opus 5.5, and the code for the later corrections by GPT-6, reviewed by GPT-6 Astra (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote or changed legal text, and none runs when the history is built; the builder was written by an AI model, and the code for the later corrections by GPT-6, reviewed by GPT-6 Astra (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 

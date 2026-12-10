@@ -83,7 +83,7 @@ Cada cambio se atribuye a la norma que el BOE indica para él, como `BOE-A-2025-
 
 Véase [`LICENSE`](LICENSE). Basado en datos de la Agencia Estatal Boletín Oficial del Estado (https://www.boe.es): los textos son los textos consolidados del BOE, reutilizados conforme a sus condiciones de reutilización (Resolución de 27 de junio de 2024). Son de carácter meramente informativo; únicamente tienen la consideración de oficiales y auténticos los textos publicados en el «Boletín Oficial del Estado». El código y la documentación son CC0 1.0.
 
-Ningún modelo de IA ha redactado ni modificado texto jurídico, y ninguno se ejecuta al construir el historial; el constructor lo escribió Claude Code con Claude Opus 5.5, y el código de las correcciones posteriores GPT-6, revisado por GPT-6 Astra (véase [`REPRODUCE.md`](REPRODUCE.md)).
+Ningún modelo de IA ha redactado ni modificado texto jurídico, y ninguno se ejecuta al construir el historial; el constructor lo escribió an AI model con an AI model, y el código de las correcciones posteriores GPT-6, revisado por GPT-6 Astra (véase [`REPRODUCE.md`](REPRODUCE.md)).
 
 Esta es una traducción de la versión inglesa ([README.en.md](README.en.md)); si difieren, prevalece la versión inglesa.
 
