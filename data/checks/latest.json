@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T06:30:44Z",
+ "generated": "2026-12-14T06:28:32Z",
  "latest": {
   "boe-estatal|spain/national/acts": {
    "attempt": 1,
@@ -26,15 +26,11 @@
     "repo": 8814,
     "source_in_scope": 8878
    },
-   "check_id": "es-boe-estatal-20261213T052614Z",
-   "commits": {
-    "count": 1,
-    "from": "5164bde6934461567a1e4c86e3480289105ffc19",
-    "to": "30109e149b12ee1c8ecc5c50a3061567a3a0f112"
-   },
+   "check_id": "es-boe-estatal-20261214T052421Z",
+   "commits": null,
    "corpus": "spain/national/acts",
    "error": null,
-   "finished": "2026-12-13T06:14:52Z",
+   "finished": "2026-12-14T06:12:30Z",
    "flags": [
     {
      "detail": "18 norms new or updated at the BOE over 7 days ago are not here in that form after this check's update",
@@ -42,8 +38,8 @@
     }
    ],
    "gap": 88,
-   "note": "the BOE's list of 12507 consolidated norms (8878 Estatal, 3629 Autonómico) was read once at 05:26 UTC for the 20 Spanish corpora (check es-boe-estatal-20261213T052614Z); this repository's data run to 2026-10-28; 44 norms are listed in data/acts.json without text (gaps below)",
-   "outcome": "changed",
+   "note": "the BOE's list of 12507 consolidated norms (8878 Estatal, 3629 Autonómico) was read once at 05:24 UTC for the 20 Spanish corpora (check es-boe-estatal-20261214T052421Z); this repository's data run to 2026-10-28; 44 norms are listed in data/acts.json without text (gaps below)",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
@@ -54,22 +50,20 @@
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "BOE-A-2026-20528"
-    ],
+    "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-12T06:15:23Z",
    "source": "boe-estatal",
-   "started": "2026-12-13T05:26:14Z",
+   "started": "2026-12-14T05:24:21Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 7,
     "examples": [],
     "held": 7652,
-    "method": "each norm's consolidated XML read again from the BOE (api/legislacion-consolidada/id/<id>, 1096 reads, 2.5 s apart), rendered by the repository's own builder (build/boe.py), and the text in force today compared with the files at the tip of main, git blob by git blob (byte for byte); a rotating sweep reads every held norm within 7 days (1093 of 7652 swept this check)",
+    "method": "each norm's consolidated XML read again from the BOE (api/legislacion-consolidada/id/<id>, 1096 reads, 2.5 s apart), rendered by the repository's own builder (build/boe.py), and the text in force today compared with the files at the tip of main, git blob by git blob (byte for byte); a rotating sweep reads every held norm within 7 days (1094 of 7652 swept this check)",
     "ok": true,
-    "swept": 1093,
+    "swept": 1094,
     "unread": 0,
     "versions_checked": 1094,
     "versions_differ": 0
