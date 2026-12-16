@@ -8,9 +8,9 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### BOE consolidated legislation, state norms (open data) · `spain/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-15 06:12 UTC**.
-- Acts held here: 8 814; current at the source: 8 791; changed at the source since the version held here: 23; no longer at the source: 0.
-- Compared with the source in this read: 1 121 of the 8 814 acts held here; the others were not compared in this read (see the check's note).
+- The official source last read and every act held here checked against it: **2026-12-16 06:07 UTC**.
+- Acts held here: 8 815; current at the source: 8 794; changed at the source since the version held here: 21; no longer at the source: 0.
+- Compared with the source in this read: 1 114 of the 8 815 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 88 (changed at the source since the version held here: 20, the source has not published its text yet: 44, in force later: 24); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
