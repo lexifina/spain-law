@@ -1,0 +1,3 @@
+## Disposición final segunda. Título competencial.
+
+Este real decreto se dicta al amparo de lo dispuesto en el artículo 149.1.8.ª y 18.ª de la Constitución Española, que establecen, respectivamente, la competencia exclusiva del Estado en materia de legislación civil, sin perjuicio de la conservación, modificación y desarrollo por las Comunidades Autónomas de los derechos civiles, forales o especiales, allí donde existan; y la competencia sobre las bases del régimen jurídico de las Administraciones públicas y el procedimiento administrativo común, sin perjuicio de las especialidades derivadas de la organización propia de las Comunidades Autónomas.
