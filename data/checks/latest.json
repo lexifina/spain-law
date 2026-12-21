@@ -1,14 +1,12 @@
 {
- "generated": "2026-12-20T06:21:15Z",
+ "generated": "2026-12-21T06:23:07Z",
  "latest": {
   "boe-estatal|spain/national/acts": {
    "attempt": 1,
    "audit": {
-    "examples": [
-     "BOE-A-2023-19027: 2 of 65 blocks of the page not found here; 623 of 87628 letters here not on the page as such"
-    ],
-    "match_neither": 1,
-    "match_new": 7,
+    "examples": [],
+    "match_neither": 0,
+    "match_new": 8,
     "match_old": 0,
     "method": "the BOE's consolidated-text page (www.boe.es/buscar/act.php?id=<id>, HTML, the text as the BOE publishes it for readers) read for norms published or read this check, and compared with the files at the tip, letters and digits: every block of the page found in the files, and at most 3% of the files' letters not on the page as such (heading blocks the XML keeps and the page no longer shows)",
     "sampled": 8,
@@ -16,73 +14,60 @@
    },
    "census": {
     "awaiting_text": 1,
-    "checked": 1098,
-    "current": 8795,
+    "checked": 1095,
+    "current": 8798,
     "gone": 0,
-    "held": 8820,
+    "held": 8821,
     "listed_without_text": 44,
     "newest_at_source": "BOE-A-2026-26479",
     "newest_in_repo": "BOE-A-2026-26420",
     "out_of_scope": 0,
-    "pending": 25,
-    "repo": 8820,
+    "pending": 23,
+    "repo": 8821,
     "source_in_scope": 8885
    },
-   "check_id": "es-boe-estatal-20261220T051515Z",
-   "commits": {
-    "count": 2,
-    "from": "ceea22ba29147463c254ff9bf5e5bb18bb203a71",
-    "to": "8b2858e5af1a3bca626532514a36a92ce5a2b997"
-   },
+   "check_id": "es-boe-estatal-20261221T051831Z",
+   "commits": null,
    "corpus": "spain/national/acts",
    "error": null,
-   "finished": "2026-12-20T06:04:01Z",
+   "finished": "2026-12-21T06:06:45Z",
    "flags": [
     {
      "detail": "19 norms new or updated at the BOE over 7 days ago are not here in that form after this check's update",
      "flag": "publish-lag"
-    },
-    {
-     "detail": "1 of 8 read again by a second route disagree",
-     "flag": "audit-disagrees"
     }
    ],
    "gap": 88,
-   "note": "the BOE's list of 12514 consolidated norms (8885 Estatal, 3629 Autonómico) was read once at 05:15 UTC for the 20 Spanish corpora (check es-boe-estatal-20261220T051515Z); this repository's data run to 2026-10-28; 44 norms are listed in data/acts.json without text (gaps below)",
+   "note": "the BOE's list of 12514 consolidated norms (8885 Estatal, 3629 Autonómico) was read once at 05:18 UTC for the 20 Spanish corpora (check es-boe-estatal-20261221T051831Z); this repository's data run to 2026-10-28; 44 norms are listed in data/acts.json without text (gaps below)",
    "outcome": "changed",
    "published": {
-    "added": [
-     "BOE-A-2002-19804",
-     "BOE-A-2023-19027",
-     "BOE-A-2026-24315"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 1119,
+   "requests": 1116,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "BOE-A-1983-6317",
-     "BOE-A-1994-26003"
-    ],
-    "removed": []
+    "changed": [],
+    "removed": [
+     "BOE-A-2002-19804"
+    ]
    },
-   "snapshot": "2026-12-19T06:15:27Z",
+   "snapshot": "2026-12-19T23:10:02Z",
    "source": "boe-estatal",
-   "started": "2026-12-20T05:15:15Z",
+   "started": "2026-12-21T05:18:31Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 7,
     "examples": [],
-    "held": 7658,
-    "method": "each norm's consolidated XML read again from the BOE (api/legislacion-consolidada/id/<id>, 1100 reads, 2.5 s apart), rendered by the repository's own builder (build/boe.py), and the text in force today compared with the files at the tip of main, git blob by git blob (byte for byte); a rotating sweep reads every held norm within 7 days (1093 of 7658 swept this check)",
+    "held": 7659,
+    "method": "each norm's consolidated XML read again from the BOE (api/legislacion-consolidada/id/<id>, 1097 reads, 2.5 s apart), rendered by the repository's own builder (build/boe.py), and the text in force today compared with the files at the tip of main, git blob by git blob (byte for byte); a rotating sweep reads every held norm within 7 days (1095 of 7659 swept this check)",
     "ok": true,
-    "swept": 1093,
+    "swept": 1095,
     "unread": 0,
-    "versions_checked": 1098,
+    "versions_checked": 1095,
     "versions_differ": 0
    }
   }
