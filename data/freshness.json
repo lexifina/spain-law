@@ -1,15 +1,15 @@
 {
  "schema": "lexifina-trail-freshness/1",
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "note": "How current this repository is, from its check trail (data/checks/): the day each official source was last read with every act held here checked against it. tools/checktrail.py reads the trail.",
- "checked_against_official_source": "2026-12-20",
+ "checked_against_official_source": "2026-12-21",
  "totals": {
-  "acts": 8820,
+  "acts": 8821,
   "by_status": {
-   "current": 1073,
-   "pending-change": 25,
+   "current": 1072,
+   "pending-change": 23,
    "stale": 0,
-   "unverified": 7722,
+   "unverified": 7726,
    "source-unavailable": 0
   }
  },
@@ -18,8 +18,8 @@
    "source": "boe-estatal",
    "name": "BOE consolidated legislation, state norms (open data)",
    "state": "available",
-   "last_successful_check": "2026-12-20",
-   "last_successful_contact": "2026-12-20"
+   "last_successful_check": "2026-12-21",
+   "last_successful_contact": "2026-12-21"
   }
  ]
 }
