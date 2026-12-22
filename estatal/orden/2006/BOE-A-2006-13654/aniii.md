@@ -267,6 +267,7 @@ Se consideran Zonas de Especial Vigilancia a efectos de esta orden los territori
 | SORIA. | 42160 | 421600005 | Vilvestre de los Nabos (municipio de Royo, El). |
 | SORIA. | 42161 | 161 | Salduero. |
 | SORIA. | 42215 | 215 | Vinuesa. |
+| VALLADOLID. | 47002 | 002 | Aguasal. |
 | VALLADOLID. | 47004 | 004 | Alaejos. |
 | VALLADOLID. | 47006 | 006 | Aldea de San Miguel. |
 | VALLADOLID. | 47007 | 007 | Aldeamayor de San Martín. |
@@ -280,9 +281,10 @@ Se consideran Zonas de Especial Vigilancia a efectos de esta orden los territori
 | VALLADOLID. | 47048 | 048 | Ceinos de Campos. |
 | VALLADOLID. | 47058 | 058 | Cuenca de Campos. |
 | VALLADOLID. | 47065 | 065 | Fresno el Viejo. |
-| VALLADOLID. | 47070 | 070 | Gatón de Campos. |
+| VALLADOLID. | 4707 | 070 | Gatón de Campos. |
 | VALLADOLID. | 47086 | 470860001 | Medina de Rioseco (municipio de Medina de Rioseco). |
 | VALLADOLID. | 47086 | 470860003 | Palacios de Campos (municipio de Medina de Rioseco). |
+| VALLADOLID. | 47104 | 104 | Olmedo. |
 | VALLADOLID. | 47092 | 092 | Montealegre de Campos. |
 | VALLADOLID. | 47094 | 094 | Moral de la Reina. |
 | VALLADOLID. | 47102 | 102 | Nueva Villa de las Torres. |
@@ -319,21 +321,28 @@ Se consideran Zonas de Especial Vigilancia a efectos de esta orden los territori
 | ALBACETE. | 02061 | 061 | Pétrola. |
 | ALBACETE. | 2003 | 3 | Albacete. |
 | ALBACETE. | 2029 | 29 | Chinchilla de Montearagón. |
-| CIUDAD REAL. | 13005 | 5 | Alcázar de San Juan. |
-| CIUDAD REAL. | 13039 | 39 | Daimiel. |
-| CIUDAD REAL. | 13072 | 72 | Retuerta del Bullaque. |
-| CIUDAD REAL. | 13100 | 100 | Ruidera. |
-| CIUDAD REAL. | 13096 | 96 | Villarrubia de los Ojos. |
-| CUENCA. | 16034 | 34 | Belmontejo. |
-| CUENCA. | 16106 | 106 | El Hito. |
-| CUENCA. | 16130 | 130 | Montalbo. |
-| CUENCA. | 16133 | 133 | Mota del Cuervo. |
+| CIUDAD REAL. | 13061 | 061 | Pedro Muñoz. |
+| CIUDAD REAL. | 13072 | 072 | Retuerta del Bullaque. |
+| CIUDAD REAL. | 13902 | 902 | Ruidera. |
+| CIUDAD REAL. | 13078 | 078 | Socuéllamos. |
+| CUENCA. | 16003 | 003 | Alarcón. |
+| CUENCA. | 16039 | 039 | Buenache de Alarcón. |
+| CUENCA. | 16072 | 072 | Castillo de Garcimuñoz. |
+| CUENCA. | 16102 | 102 | Honrubia. |
+| CUENCA. | 16104 | 104 | Hontecillas. |
+| CUENCA. | 16124 | 124 | Mesas, Las. |
+| CUENCA. | 16139 | 139 | Olivares de Júcar. |
+| CUENCA. | 16142 | 142 | Olmedilla de Alarcón. |
+| CUENCA. | 16153 | 153 | Pedernoso, El. |
+| CUENCA. | 16154 | 154 | Pedroñeras, Las. |
+| CUENCA. | 16196 | 196 | Santa María de los Llanos. |
+| CUENCA. | 16236 | 236 | Valverde de Júcar. |
 | GUADALAJARA. | 19022 | 22 | Almonacid de Zorita. |
 | GUADALAJARA. | 19054 | 19054 | Azuqueca de Henares. |
 | GUADALAJARA. | 19245 | 245 | Sacedón. |
-| TOLEDO. | 45101 | 101 | Miguel Esteban. |
-| TOLEDO. | 45141 | 141 | Quero. |
-| TOLEDO. | 45187 | 187 | Villafranca de los Caballeros. |
+| TOLEDO. | 45084 | 084 | Lillo. |
+| TOLEDO. | 45135 | 135 | Puebla de Almoradiel, La. |
+| TOLEDO. | 45167 | 167 | Toboso, El. |
 | Cataluña |
 | BARCELONA. | 08020 | 020 | Begues. |
 | BARCELONA. | 08023 | 023 | Bigues i Riells del Fai. |
@@ -654,6 +663,8 @@ Se consideran Zonas de Especial Vigilancia a efectos de esta orden los territori
 | MADRID. | 28729 | 729 | Valdemanco. |
 | MADRID. | 28891 | 891 | Velilla de San Antonio. |
 | * Código de identificación del municipio de acuerdo al Instituto Nacional de Estadística (código provincia + código municipio). |
+
+> Se modifica por el apartado 3 de la Resolución de 14 de diciembre de 2026. Ref. BOE-A-2026-26658
 
 > Se modifica por el art. único.7 de la Orden APA/782/2022, de 5 de agosto. Ref. BOE-A-2022-13531
 

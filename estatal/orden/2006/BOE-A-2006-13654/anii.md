@@ -259,6 +259,27 @@ Se consideran zonas de especial riesgo a efectos de esta orden los municipios in
 | Cantabria. | 39079 | 079 | Santoña. |
 | Cantabria. | 39084 | 084 | Solórzano. |
 | Cantabria. | 39102 | 102 | Voto. |
+| Castilla-La Mancha. | Albacete. | 02003 | 003 | Albacete. |
+| Albacete. | 02029 | 029 | Chinchilla de Monte-Aragón. |
+| Albacete. | 02057 | 057 | Ossa de Montiel. |
+| Albacete. | 02061 | 061 | Pétrola. |
+| Ciudad Real. | 13005 | 005 | Alcázar de San Juan |
+| Ciudad Real. | 13010 | 010 | Alhambra. |
+| Ciudad Real. | 13019 | 019 | Argamansilla de Alba. |
+| Ciudad Real. | 13039 | 039 | Daimiel. |
+| Ciudad Real. | 13089 | 089 | Villahermosa. |
+| Ciudad Real. | 13096 | 096 | Villarrubia de los Ojos. |
+| Cuenca. | 16004 | 004 | Albaladejo del Cuende |
+| Cuenca. | 16034 | 034 | Belmontejo |
+| Cuenca. | 16101 | 101 | Hito, El |
+| Cuenca. | 16130 | 130 | Montalbo |
+| Cuenca. | 16133 | 133 | Mota del Cuervo |
+| Cuenca. | 16273 | 273 | Villaverde y Pasaconsol |
+| Guadalajara. | 19046 | 046 | Azuqueca de Henares. |
+| Toledo. | 45101 | 101 | Miguel Esteban. |
+| Toledo. | 45141 | 141 | Quero. |
+| Toledo. | 45185 | 185 | Villacañas |
+| Toledo. | 45187 | 187 | Villafranca de los Caballeros |
 | Castilla y León. | Palencia. | 34001 | 001 | Abarca de Campos. |
 | Palencia. | 34019 | 019 | Autillo de Campos. |
 | Palencia. | 34024 | 024 | Baquerín de Campos. |
@@ -497,6 +518,7 @@ Se consideran zonas de especial riesgo a efectos de esta orden los municipios in
 | Valencia/València. | 46066 | 066 | Benirredrà. |
 | Valencia/València. | 46082 | 082 | Canet d'En Berenguer. |
 | Valencia/València. | 46094 | 094 | Catarroja. |
+| Valencia/València. | 46105 | 105 | Cullera |
 | Valencia/València. | 46113 | 113 | Daimús. |
 | Valencia/València. | 46122 | 122 | Faura. |
 | Valencia/València. | 46127 | 127 | Font d'En Carròs, la. |
@@ -576,6 +598,8 @@ Se consideran zonas de especial riesgo a efectos de esta orden los municipios in
 | Ceuta. | Ceuta. | 51001 | 001 | Ceuta. |
 | Melilla. | Melilla. | 52001 | 001 | Melilla. |
 | * Código de identificación del municipio de acuerdo al Instituto Nacional de Estadística (código provincia + código municipio). |
+
+> Se modifica por el apartado 2 de la Resolución de 14 de diciembre de 2026. Ref. BOE-A-2026-26658
 
 > Se modifica por el art. único.3 de la Orden APA/331/2025, de 2 de abril. Ref. BOE-A-2025-6950
 

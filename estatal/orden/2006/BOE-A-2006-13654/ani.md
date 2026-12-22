@@ -76,17 +76,25 @@ Comunidad Autónoma de Castilla-La Mancha
 
 – Laguna de Navaseca. Provincia de Ciudad Real.
 
-– Cola Embalse Torre Abraham. Provincia de Ciudad Real.
+– Cola del embalse de Torre Abraham. Provincia de Ciudad Real.
+
+– Laguna de la Veguilla. Provincia de Ciudad Real.
 
 – Laguna de Manjavacas. Provincia de Cuenca.
 
 – Laguna del Hito. Provincia de Cuenca.
+
+– Cola del embalse de Alarcón. Provincia de Cuenca.
 
 – Acequilla del Henares. Provincia de Guadalajara.
 
 – Charcones de Miguel Esteban. Provincia de Toledo.
 
 – Laguna de Taray. Provincia de Toledo.
+
+– Lagunas Grande y Chica de Villafranca de los Caballeros. Provincia de Toledo.
+
+– Laguna Larga de Villacañas. Provincia de Toledo.
 
 Comunidad Autónoma de Cataluña
 
@@ -239,6 +247,8 @@ Comunidad Autónoma de Extremadura
 – Arrozales de Gorbea. Provincias de Cáceres y Badajoz.
 
 – Embalse de García Sola. Provincias de Cáceres y Badajoz.
+
+> Se modifica por el apartado 1 de la Resolución de 14 de diciembre de 2026. Ref. BOE-A-2026-26658
 
 > Se modifica por el art. único.2 de la Orden APA/331/2025, de 2 de abril. Ref. BOE-A-2025-6950
 
