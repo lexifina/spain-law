@@ -1,100 +1,104 @@
 {
- "generated": "2026-12-22T06:24:33Z",
+ "generated": "2026-12-23T06:25:10Z",
  "latest": {
   "boe-estatal|spain/national/acts": {
    "attempt": 1,
    "audit": {
-    "examples": [
-     "BOE-A-1996-750: 5 of 82 blocks of the page not found here; 1764 of 92339 letters here not on the page as such",
-     "BOE-A-1999-1826: 17 of 194 blocks of the page not found here; 15900 of 458751 letters here not on the page as such"
-    ],
-    "match_neither": 2,
-    "match_new": 6,
+    "examples": [],
+    "match_neither": 0,
+    "match_new": 8,
     "match_old": 0,
     "method": "the BOE's consolidated-text page (www.boe.es/buscar/act.php?id=<id>, HTML, the text as the BOE publishes it for readers) read for norms published or read this check, and compared with the files at the tip, letters and digits: every block of the page found in the files, and at most 3% of the files' letters not on the page as such (heading blocks the XML keeps and the page no longer shows)",
     "sampled": 8,
     "unread": 0
    },
    "census": {
-    "awaiting_text": 0,
-    "checked": 1107,
-    "current": 8797,
+    "awaiting_text": 3,
+    "checked": 1109,
+    "current": 8792,
     "gone": 0,
     "held": 8821,
     "listed_without_text": 44,
-    "newest_at_source": "BOE-A-2026-26479",
+    "newest_at_source": "BOE-A-2026-26788",
     "newest_in_repo": "BOE-A-2026-26420",
     "out_of_scope": 0,
-    "pending": 24,
+    "pending": 29,
     "repo": 8821,
-    "source_in_scope": 8885
+    "source_in_scope": 8886
    },
-   "check_id": "es-boe-estatal-20261222T051832Z",
+   "check_id": "es-boe-estatal-20261223T051847Z",
    "commits": {
-    "count": 2,
-    "from": "4ebc3db9039b455a5b76b5a6c70e508d754061e8",
-    "to": "3e50c9f83dab25452ebd316b10ebc0b43e5d8dc1"
+    "count": 5,
+    "from": "d68fabc2d916a561e20726cfb3ca4a1f30ae0b16",
+    "to": "61ea746b4ba09c3950abd8b9a806b39fb0e9543c"
    },
    "corpus": "spain/national/acts",
    "error": null,
-   "finished": "2026-12-22T06:07:44Z",
+   "finished": "2026-12-23T06:08:22Z",
    "flags": [
     {
      "detail": "19 norms new or updated at the BOE over 7 days ago are not here in that form after this check's update",
      "flag": "publish-lag"
-    },
-    {
-     "detail": "2 of 8 read again by a second route disagree",
-     "flag": "audit-disagrees"
     }
    ],
-   "gap": 87,
-   "note": "the BOE's list of 12515 consolidated norms (8885 Estatal, 3630 Autonómico) was read once at 05:18 UTC for the 20 Spanish corpora (check es-boe-estatal-20261222T051832Z); this repository's data run to 2026-10-28; 44 norms are listed in data/acts.json without text (gaps below)",
+   "gap": 91,
+   "note": "the BOE's list of 12516 consolidated norms (8886 Estatal, 3630 Autonómico) was read once at 05:18 UTC for the 20 Spanish corpora (check es-boe-estatal-20261223T051847Z); this repository's data run to 2026-10-28; 44 norms are listed in data/acts.json without text (gaps below)",
    "outcome": "changed",
    "published": {
     "added": [],
     "changed": [
-     "BOE-A-2006-13654"
+     "BOE-A-2006-9958",
+     "BOE-A-2019-1394",
+     "BOE-A-2020-14368",
+     "BOE-A-2025-1560",
+     "BOE-A-2026-14112",
+     "BOE-A-2026-6544"
     ],
     "removed": []
    },
-   "requests": 1128,
+   "requests": 1130,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "BOE-A-2026-26788"
+    ],
     "changed": [
      "BOE-A-1983-6317",
-     "BOE-A-1994-26003",
-     "BOE-A-1995-25444",
-     "BOE-A-1998-10407",
+     "BOE-A-1992-28741",
+     "BOE-A-2000-6533",
+     "BOE-A-2003-23514",
      "BOE-A-2006-13087",
-     "BOE-A-2006-13654",
-     "BOE-A-2007-4233",
-     "BOE-A-2010-9274",
-     "BOE-A-2015-10565",
-     "BOE-A-2015-11430",
-     "BOE-A-2018-750",
-     "BOE-A-2019-1394",
-     "BOE-A-2022-24434",
-     "BOE-A-2023-19027",
-     "BOE-A-2023-7500"
+     "BOE-A-2006-9958",
+     "BOE-A-2007-19884",
+     "BOE-A-2014-3559",
+     "BOE-A-2015-11722",
+     "BOE-A-2015-8646",
+     "BOE-A-2017-12902",
+     "BOE-A-2020-14368",
+     "BOE-A-2021-9347",
+     "BOE-A-2025-1560",
+     "BOE-A-2026-14112",
+     "BOE-A-2026-19329",
+     "BOE-A-2026-6544"
     ],
-    "removed": []
+    "removed": [
+     "BOE-A-2019-1394"
+    ]
    },
-   "snapshot": "2026-12-21T15:24:42Z",
+   "snapshot": "2026-12-22T12:47:42Z",
    "source": "boe-estatal",
-   "started": "2026-12-22T05:18:32Z",
+   "started": "2026-12-23T05:18:47Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 7,
     "examples": [],
     "held": 7659,
-    "method": "each norm's consolidated XML read again from the BOE (api/legislacion-consolidada/id/<id>, 1109 reads, 2.5 s apart), rendered by the repository's own builder (build/boe.py), and the text in force today compared with the files at the tip of main, git blob by git blob (byte for byte); a rotating sweep reads every held norm within 7 days (1092 of 7659 swept this check)",
+    "method": "each norm's consolidated XML read again from the BOE (api/legislacion-consolidada/id/<id>, 1111 reads, 2.5 s apart), rendered by the repository's own builder (build/boe.py), and the text in force today compared with the files at the tip of main, git blob by git blob (byte for byte); a rotating sweep reads every held norm within 7 days (1091 of 7659 swept this check)",
     "ok": true,
-    "swept": 1092,
+    "swept": 1091,
     "unread": 0,
-    "versions_checked": 1107,
+    "versions_checked": 1109,
     "versions_differ": 0
    }
   }
