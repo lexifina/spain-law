@@ -1,8 +1,12 @@
 ## ANEXO I
 
-## Modelo 05. Impuesto Especial sobre Determinados Medios de Transporte. Solicitud de no sujeción, exención y reducción
+## Impuesto Especial sobre determinados Medios de Transporte. Solicitud de no sujeción, exención y reducción
 
-![imagen](https://www.boe.es/datos/imagenes/disp/2021/298/20577_10721121_4.png)
+![imagen](https://www.boe.es/datos/imagenes/disp/2026/317/26917_17826831_4.png)
+
+> Se sustituye por el anexo III de la Orden HAC/1382/2026, de 15 de diciembre, según establece su disposición final 4.6. Ref. BOE-A-2026-26917
+
+> Téngase en cuenta que este modelo será aplicable por primera vez a los modelos presentados a partir del día 1 de febrero de 2027, según establece la disposición final 5.a) de la citada Orden.
 
 > Se sustituye por el anexo II de la Orden HFP/1395/2021, de 9 de diciembre, según establece su art. 4. Ref. BOE-A-2021-20577
 
