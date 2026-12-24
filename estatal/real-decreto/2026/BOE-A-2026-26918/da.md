@@ -1,0 +1,9 @@
+## Disposición adicional primera. Parques nacionales marinos.
+
+1. En los parques nacionales declarados en aguas marítimas bajo soberanía nacional, el régimen de protección de los recursos pesqueros se regulará en el marco de los correspondientes Planes Rectores de Uso y Gestión aprobados por el Gobierno de la Nación, a propuesta del ministerio competente en materia de parques nacionales y con participación en su elaboración de la administración pesquera, y se ajustará a los criterios previstos en el Plan Director de la Red de Parques Nacionales; ello sin perjuicio de lo dispuesto en el artículo 26 de la Ley 5/2023, de 17 de marzo, de pesca sostenible e investigación pesquera.
+
+2. Cuando un parque nacional marino de declaración y gestión estatal incluya aguas interiores en las que la competencia en materia de pesca corresponda a la comunidad autónoma del litoral, la administración autonómica competente establecerá el régimen de protección de los recursos pesqueros que resulte procedente en el ámbito exclusivo de las aguas interiores, teniendo en cuenta los criterios previstos en el Plan Director de la Red de Parques Nacionales y en el Plan Rector de Uso y Gestión del espacio.
+
+3. En la elaboración de los Planes Rectores de Uso y Gestión de los parques nacionales a los que se refiere esta disposición participará el ministerio competente en materia de marina mercante cuando sus determinaciones afecten a la navegación marítima o a sus actividades conexas, incluido el fondeo.
+
+4. Cuando las determinaciones de los Planes Rectores de Uso y Gestión de los parques nacionales marinos, o las medidas adoptadas en su desarrollo, puedan afectar al ejercicio de competencias legalmente atribuidas al Ministerio de Defensa, se garantizará la participación de dicho departamento en el ámbito de sus competencias, sin perjuicio de las correspondientes a las demás administraciones públicas.

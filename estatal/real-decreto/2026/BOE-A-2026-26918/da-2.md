@@ -1,0 +1,7 @@
+## Disposición adicional segunda. Parques nacionales marítimo-terrestres.
+
+1. Cuando un parque nacional marítimo-terrestre incluya aguas exteriores, el Gobierno, a propuesta conjunta de los ministerios competentes en materia de parques nacionales y de pesca, en el ámbito de sus respectivas competencias y de conformidad con lo dispuesto en el artículo 26 de la Ley 5/2023, de 17 de marzo, de pesca sostenible e investigación pesquera, establecerá el régimen de protección de los recursos pesqueros que resulte procedente en el ámbito exclusivo de las citadas aguas, teniendo en cuenta los criterios previstos en el Plan Director de la Red de Parques Nacionales.
+
+2. Cuando, en el caso de parques nacionales marítimo-terrestres, sus Planes Rectores de Uso y Gestión o las medidas adoptadas en su desarrollo o aplicación, comporten limitaciones o prohibiciones a la navegación marítima o a sus actividades conexas, incluido el fondeo, en la definición de estas limitaciones o prohibiciones participarán los ministerios competentes en materia de parques nacionales y de marina mercante, así como el Ministerio de Defensa en lo relativo a cometidos de la Armada.
+
+3. Cuando las determinaciones de los Planes Rectores de Uso y Gestión de los parques nacionales marítimo-terrestres, o las medidas adoptadas en su desarrollo, puedan afectar al ejercicio de competencias legalmente atribuidas al Ministerio de Defensa, se garantizará la participación de dicho departamento en el ámbito de sus competencias, sin perjuicio de las correspondientes a las demás administraciones públicas.
