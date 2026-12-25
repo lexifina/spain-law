@@ -20,22 +20,20 @@
 
 3.7 Revisar el proceso de autoevaluación de capital teniendo en cuenta el impacto de los ciclos económicos, sensibilidad a otros riesgos y factores externos.
 
-3.8 Revisar el cumplimiento de la obligación de divulgación de la información sobre solvencia a que hace referencia el artículo 70 bis de la Ley 24,/1988, de 28 de julio, y, en particular, la información relativa a las prácticas y políticas de remuneración para aquellas categorías de empleados cuyas actividades profesionales puedan tener impacto en sus perfiles de riesgo y para las personas que efectivamente dirigen la actividad de la entidad.
+3.8 Revisar el cumplimiento de la obligación de divulgación de la información sobre solvencia a que hace referencia el artículo 31 del Real Decreto 815/2023, de 8 de noviembre, por el que se desarrolla la Ley 6/2023, de 17 de marzo, y, en particular, la información relativa a las prácticas y políticas de remuneración para aquellas categorías de empleados cuyas actividades profesionales puedan tener impacto en sus perfiles de riesgo y para las personas que efectivamente dirigen la actividad de la entidad.
 
 3.9 Asegurar el cumplimiento de otras obligaciones, entre las que se señalan:
 
-3.9.1 El régimen de las actividades y operaciones desarrolladas por las agencias de valores y las sociedades gestoras de cartera de conformidad con los artículo 51 a 53 del Real Decreto 217/2008, de 15 de febrero.
+3.9.1 El régimen de las actividades y operaciones desarrolladas por las agencias de valores, las sociedades gestoras de cartera y las empresas de asesoramiento financiero de conformidad con los artículos 73 a 75 del Real Decreto 813/2023, de 8 de noviembre.
 
 3.9.2 Los procedimientos relacionados con el sistema retributivo, en particular, las remuneraciones de tipo variable que deben ser compatibles con el mantenimiento de una base de capital sólida, de conformidad con los requisitos señalados en la normativa de solvencia.
 
 3.9.3 Los procedimientos relacionados con la conservación de la justificación documental de los controles realizados por la unidad de gestión de riesgos.
 
-3.9.4 Informar por escrito a la alta dirección, con una periodicidad mínima trimestral, sobre el resultado de los trabajos realizados, destacando la superación de los límites de riesgos establecidos, así como las medidas propuestas que se consideren adecuadas para su subsanación, y la efectividad de las medidas adoptadas en relación con los mismos.
-
-No obstante, la función de gestión de riesgos deberá informar, con carácter inmediato, a la alta dirección, de cualquier incidencia o incumplimiento que revista una especial relevancia.
-
-4. Asimismo, la unidad que desempeña la función de gestión de riesgos deberá elaborar, al menos anualmente, un informe que firmará el responsable de dicha unidad, en el que se detalle el resultado de los trabajos realizados, destacando la superación del nivel de riesgo global y de los niveles de riesgo específicos por líneas de negocio, junto con las propuestas de medidas que se consideren adecuadas. El informe será remitido a la alta dirección de la empresa de servicios de inversión, dentro de los cuatro primeros meses de cada ejercicio, para que tome conocimiento del mismo y, en su caso, adopte las medidas oportunas para solucionar las incidencias puestas de manifiesto. En todo caso, este informe deberá estar a disposición de la Comisión Nacional del Mercado de Valores.
+4. La unidad que desempeña la función de gestión de riesgos deberá elaborar y elevar a la alta dirección, al menos anualmente, un informe que firmará el responsable de dicha unidad, en el que se detalle el resultado de los trabajos realizados, destacando la superación del nivel de riesgo global y de los niveles de riesgo específicos por líneas de negocio, junto con las propuestas de medidas que se consideren adecuadas. No obstante, deberá informar, con carácter inmediato, a la alta dirección, de cualquier incidencia o incumplimiento que revista una especial relevancia.
 
 A los efectos del cumplimiento de esta obligación, será válido el informe anual de autoevaluación de capital al que hace referencia la normativa en materia de solvencia, que en su caso, deberá actualizarse con los requisitos de información previstos en esta norma.
 
-5. En el caso de que exista una única unidad que desempeñe las funciones de control, de acuerdo con lo previsto en el apartado 3 de la norma cuarta, y a los efectos de lo previsto en los apartados 3.9.4 y 4 anteriores, podrá elaborarse un único informe, con carácter anual, en el que se encuentren perfectamente separados e identificados los resultados de las actividades de la funciones de cumplimiento normativo, gestión de riesgos y, en su caso, auditoría interna.
+5. En el caso de que exista una única unidad que desempeñe las funciones de control, de acuerdo con lo previsto en el apartado 2 de la norma cuarta, y a los efectos de lo previsto en el apartado 4 anterior, podrá elaborarse un único informe, con carácter anual, en el que se encuentren perfectamente separados e identificados los resultados de las actividades de las funciones de cumplimiento normativo, gestión de riesgos y, en su caso, auditoría interna.
+
+> Se modifica por la norma cuarta.8 y 9 de la Circular 2/2026, de 25 de noviembre. Ref. BOE-A-2026-25577

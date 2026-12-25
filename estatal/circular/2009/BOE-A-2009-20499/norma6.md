@@ -18,4 +18,6 @@ Asimismo, el plan de auditoría deberá contemplar el examen y evaluación de la
 
 c) Informar periódicamente al consejo de administración de la SGIIC o sociedad de inversión sobre el resultado de los trabajos realizados, destacando las observaciones y recomendaciones significativas, así como sobre la efectividad de las medidas adoptadas por el consejo de administración de la SGIIC o sociedad de inversión en relación con las mismas.
 
-2. Asimismo, la función de auditoría interna deberá elaborar anualmente un informe sobre el resultado de sus actividades, que será remitido al consejo de administración de la SGIIC o sociedad de inversión, y enviado a la Comisión Nacional del Mercado de Valores, con carácter general, por vía telemática mediante el sistema CIFRADOC/CNMV, aprobado por acuerdo del Consejo de la Comisión Nacional del Mercado de Valores de 15 de septiembre de 2006 u otro similar, de acuerdo con los requerimientos técnicos establecidos en cada momento, dentro de los cuatro primeros meses de cada ejercicio.
+2. Asimismo, la función de auditoría interna deberá elaborar anualmente un informe sobre el resultado de sus actividades, que será remitido al consejo de administración de la SGIIC o sociedad de inversión. En todo caso, este informe deberá estar a disposición de la Comisión Nacional del Mercado de Valores.
+
+> Se modifica el apartado 2 por la norma segunda.11 de la Circular 2/2026, de 25 de noviembre. Ref. BOE-A-2026-25577

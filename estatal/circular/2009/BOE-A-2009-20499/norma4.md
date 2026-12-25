@@ -2,7 +2,7 @@
 
 1. La unidad, dentro de la organización, que garantice el desempeño de la función de gestión de riesgos deberá:
 
-a) Depender de una persona en la organización con suficiente autoridad para promover la independencia y garantizar una amplia cobertura de la función de gestión de riesgos.
+a) Depender directamente del consejo de administración o de una comisión independiente creada en su seno, o alternativamente de un Director General o miembro de la alta dirección o miembro del consejo de administración con suficiente autoridad para promover el adecuado desempeño de la función de gestión de riesgos, velando por que el ejercicio de sus restantes funciones no comprometa su independencia o autoridad.
 
 b) Establecer, aplicar y mantener procedimientos adecuados de gestión del riesgo que permitan determinar los riesgos derivados de las actividades de las IIC, así como de la propia SGIIC o sociedad de inversión, de acuerdo con el nivel de riesgo global aprobado por el consejo de administración de la SGIIC o de la sociedad de inversión, y con los niveles de riesgo específicos establecidos, en su caso, por su comité de inversiones.
 
@@ -42,10 +42,12 @@ En todo caso, la evaluación del riesgo de liquidez, tanto a nivel de las IIC ge
 
 (viii) Revisar periódicamente las políticas y procedimientos de selección de las entidades que intermedian las operaciones realizadas por la SGIIC por cuenta de las IIC por ella gestionadas o la sociedad de inversión, con especial atención a la calidad de ejecución de las entidades designadas.
 
-c) Informar por escrito a todos los consejeros de la SGIIC o sociedad de inversión, con una periodicidad mínima trimestral, sobre el resultado de los trabajos realizados, destacando la superación del nivel de riesgo global y de los niveles de riesgo específicos de las IIC gestionadas y de la propia SGIIC o la sociedad de inversión, así como sobre la efectividad de las medidas adoptadas por el consejo de administración de la SGIIC o sociedad de inversión en relación con los mismos.
+c) Informar periódicamente por escrito a todos los consejeros de la SGIIC o sociedad de inversión, y al menos una vez al año, sobre el resultado de los trabajos realizados, destacando la superación del nivel de riesgo global y de los niveles de riesgo específicos de las IIC gestionadas y de la propia SGIIC o la sociedad de inversión, así como sobre la efectividad de las medidas adoptadas por el consejo de administración de la SGIIC o sociedad de inversión en relación con los mismos.
 
-No obstante, la unidad de gestión de riesgos deberá informar, con carácter inmediato, al consejo de administración de la SGIIC o sociedad de inversión o a la persona que éste designe, de cualquier incidencia o anomalía que revista una especial relevancia.
+No obstante, la unidad de gestión de riesgos deberá informar, con carácter inmediato, al consejo de administración de la SGIIC o sociedad de inversión, de cualquier incidencia o anomalía que revista una especial relevancia.
 
 2. Asimismo, la función de gestión de riesgos deberá elaborar anualmente un informe sobre el resultado de sus actividades, que será remitido al consejo de administración de la SGIIC o sociedad de inversión, dentro de los cuatro primeros meses de cada ejercicio, para que tome conocimiento del mismo y, en su caso, adopte las medidas oportunas para solucionar las incidencias puestas de manifiesto. En todo caso, este informe deberá estar a disposición de la Comisión Nacional del Mercado de Valores.
 
 No obstante, en el caso de que exista un única unidad que garantice el desempeño de las funciones de cumplimiento normativo y de gestión de riesgos, de acuerdo con lo previsto en el apartado 3 de la Norma 3.ª, podrá elaborarse un único informe en el que se encuentren perfectamente separados e identificados los resultados de las actividades de la función de gestión de riesgos y de la función de cumplimiento normativo.
+
+> Se modifican las letras a) y c) del apartado 1 por la norma segunda.4 y 5 de la Circular 2/2026, de 25 de noviembre. Ref. BOE-A-2026-25577

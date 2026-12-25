@@ -26,6 +26,8 @@ d) Conclusiones obtenidas del trabajo realizado especificando las recomendacione
 
 e) Situación de las recomendaciones de mejora de informes anteriores y efectividad de las medidas adoptadas por el órgano de administración.
 
-Las entidades deberán presentar dicho informe, que tendrá carácter reservado, a la Comisión Nacional del Mercado de Valores a través del servicio CIFRADOC/CNMV, en el registro Electrónico de la Comisión Nacional del Mercado de Valores como documento electrónico normalizado, de acuerdo con lo establecido en la Resolución del Presidente de la Comisión Nacional del Mercado de Valores de 16 de noviembre de 2011, por la que se crea y regula el Registro Electrónico de la Comisión Nacional del Mercado de Valores, en el mismo plazo de rendición que las cuentas anuales auditadas.
+En todo caso, este informe deberá estar a disposición de la Comisión Nacional del Mercado de Valores.
 
 Las entidades en las que exista una única unidad que garantice el desempeño de las funciones de control, de acuerdo con lo previsto en el apartado 3 de la norma cuarta, podrán elaborar y remitir un único informe, de carácter anual, que será presentado al órgano de administración, en el que se encuentren perfectamente separados e identificados los resultados de las actividades de las funciones de auditoría interna.
+
+> Se modifica el penúltimo párrafo del apartado 3 por la norma cuarta.10 de la Circular 2/2026, de 25 de noviembre. Ref. BOE-A-2026-25577
