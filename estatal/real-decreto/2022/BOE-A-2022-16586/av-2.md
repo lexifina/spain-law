@@ -21,7 +21,17 @@ Albaricoque, cereza, ciruela, kiwi, melocotón, nectarina, níspero, papaya, par
 
 iii) Categoría C.
 
-Aguacate, calabacín, calabaza, caqui, cebolla, clementina, coliflor, híbridos de pequeños cítricos, limón, mandarina, manzana, melón, naranja, pepino, repollo/col, sandía, satsuma, tomate y zanahoria.
+Aguacate, boniato, borraja, calabacín, calabaza, caqui, cebolla, clementina, coliflor, híbridos de pequeños cítricos, limón, mandarina, manzana, melón, naranja, pepino, repollo/col, sandía, satsuma, tomate y zanahoria.
+
+> Téngase en cuenta que esta actualización del apartado iii), establecida por el art. 2.8 del Real Decreto 610/2026, de 22 de julio. Ref. BOE-A-2026-16094, entra en vigor el 1 de enero de 2027, según establece su disposición final única.
+
+> Redacción anterior:
+
+> "iii) Categoría C.
+
+> Aguacate, calabacín, calabaza, caqui, cebolla, clementina, coliflor, híbridos de pequeños cítricos, limón, mandarina, manzana, melón, naranja, pepino, repollo/col, sandía, satsuma, tomate y zanahoria."
+
+> Se modifica, con efectos desdel el 1 de enero de 2027, el apartado iii) por el art. 2.8 del Real Decreto 610/2026, de 22 de julio. Ref. BOE-A-2026-16094
 
 > Se modifica el apartado iii) por la disposición final 4.7 del Real Decreto 683/2025, de 29 de julio. Ref. BOE-A-2025-15746
 
