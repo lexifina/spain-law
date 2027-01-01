@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T06:57:07Z",
+ "generated": "2027-01-01T06:10:24Z",
  "latest": {
   "boe-estatal|spain/national/acts": {
    "attempt": 1,
    "audit": {
     "examples": [
-     "BOE-A-2014-6123: 3 of 143 blocks of the page not found here; 4943 of 336633 letters here not on the page as such",
-     "BOE-A-2013-8191: 3 of 49 blocks of the page not found here; 5692 of 83204 letters here not on the page as such"
+     "BOE-A-2019-1789: 4 of 26 blocks of the page not found here; 7828 of 64627 letters here not on the page as such",
+     "BOE-A-2022-4972: 8 of 146 blocks of the page not found here; 9550 of 488171 letters here not on the page as such"
     ],
     "match_neither": 2,
     "match_new": 6,
@@ -17,27 +17,27 @@
    },
    "census": {
     "awaiting_text": 3,
-    "checked": 1122,
-    "current": 8797,
+    "checked": 1128,
+    "current": 8770,
     "gone": 0,
-    "held": 8825,
+    "held": 8826,
     "listed_without_text": 42,
     "newest_at_source": "BOE-A-2026-27475",
-    "newest_in_repo": "BOE-A-2026-26918",
+    "newest_in_repo": "BOE-A-2026-27401",
     "out_of_scope": 0,
-    "pending": 28,
-    "repo": 8825,
+    "pending": 56,
+    "repo": 8826,
     "source_in_scope": 8892
    },
-   "check_id": "es-boe-estatal-20261231T051544Z",
+   "check_id": "es-boe-estatal-20270101T051724Z",
    "commits": {
-    "count": 6,
-    "from": "088273ff48612c304a0ac933d01fbea908ff5cfa",
-    "to": "d9f86d49838ef81e78eaa76d84c11f22de2d5d29"
+    "count": 27,
+    "from": "ad8dfb313ffcaa30e2a4bfbef791f173f8d582ad",
+    "to": "c3efa27a13898716159ac11c9a00d8402d8a2b29"
    },
    "corpus": "spain/national/acts",
    "error": null,
-   "finished": "2026-12-31T06:52:56Z",
+   "finished": "2027-01-01T06:07:18Z",
    "flags": [
     {
      "detail": "22 norms new or updated at the BOE over 7 days ago are not here in that form after this check's update",
@@ -48,81 +48,77 @@
      "flag": "audit-disagrees"
     }
    ],
-   "gap": 93,
-   "note": "the BOE's list of 12524 consolidated norms (8892 Estatal, 3632 Autonómico) was read once at 05:15 UTC for the 20 Spanish corpora (check es-boe-estatal-20261231T051544Z); this repository's data run to 2026-10-28; 42 norms are listed in data/acts.json without text (gaps below)",
+   "gap": 87,
+   "note": "the BOE's list of 12524 consolidated norms (8892 Estatal, 3632 Autonómico) was read once at 05:17 UTC for the 20 Spanish corpora (check es-boe-estatal-20270101T051724Z); this repository's data run to 2026-10-28; 42 norms are listed in data/acts.json without text (gaps below)",
    "outcome": "changed",
    "published": {
     "added": [
-     "BOE-A-2026-27401"
+     "BOE-A-2005-6970",
+     "BOE-A-2009-8961",
+     "BOE-A-2013-13762",
+     "BOE-A-2025-25042",
+     "BOE-A-2026-11588",
+     "BOE-A-2026-24189",
+     "BOE-A-2026-24190",
+     "BOE-A-2026-24301",
+     "BOE-A-2026-24926",
+     "BOE-A-2026-26421",
+     "BOE-A-2026-26479"
     ],
     "changed": [
-     "BOE-A-2014-6123",
-     "BOE-A-2017-13790",
-     "BOE-A-2021-21217",
-     "BOE-A-2024-27148"
+     "BOE-A-1992-28740",
+     "BOE-A-1992-28925",
+     "BOE-A-2003-23186",
+     "BOE-A-2003-4786",
+     "BOE-A-2005-6098",
+     "BOE-A-2006-17498",
+     "BOE-A-2006-20764",
+     "BOE-A-2007-6820",
+     "BOE-A-2011-17836",
+     "BOE-A-2012-3168",
+     "BOE-A-2015-11724",
+     "BOE-A-2015-13208",
+     "BOE-A-2017-5312",
+     "BOE-A-2018-5890",
+     "BOE-A-2019-17286",
+     "BOE-A-2019-1789",
+     "BOE-A-2020-15602",
+     "BOE-A-2021-10162",
+     "BOE-A-2021-21790",
+     "BOE-A-2022-16586",
+     "BOE-A-2022-1718",
+     "BOE-A-2022-22128",
+     "BOE-A-2022-23047",
+     "BOE-A-2022-24434",
+     "BOE-A-2022-4972",
+     "BOE-A-2026-23604",
+     "BOE-A-2026-3815"
     ],
     "removed": []
    },
-   "requests": 1145,
+   "requests": 1150,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "BOE-A-2026-27401",
-     "BOE-A-2026-27475"
-    ],
+    "added": [],
     "changed": [
-     "BOE-A-1979-30177",
-     "BOE-A-1982-15031",
-     "BOE-A-1982-20820",
-     "BOE-A-1982-20821",
-     "BOE-A-1983-6317",
-     "BOE-A-1985-5392",
-     "BOE-A-1986-6859",
-     "BOE-A-1989-10767",
-     "BOE-A-1998-23284",
-     "BOE-A-2002-25422",
-     "BOE-A-2003-20977",
-     "BOE-A-2003-23186",
-     "BOE-A-2006-13087",
-     "BOE-A-2006-13371",
-     "BOE-A-2007-16478",
-     "BOE-A-2007-20635",
-     "BOE-A-2007-8444",
-     "BOE-A-2009-10329",
-     "BOE-A-2009-17000",
-     "BOE-A-2010-9274",
-     "BOE-A-2013-13645",
-     "BOE-A-2013-5940",
-     "BOE-A-2014-6123",
-     "BOE-A-2015-11430",
-     "BOE-A-2018-15406",
-     "BOE-A-2019-17286",
-     "BOE-A-2020-1066",
-     "BOE-A-2020-15602",
-     "BOE-A-2021-21217",
-     "BOE-A-2021-4239",
-     "BOE-A-2024-27148",
-     "BOE-A-2026-26373",
-     "BOE-A-2026-6544"
+     "BOE-A-1982-20824"
     ],
-    "removed": [
-     "BOE-A-2017-13790"
-    ]
+    "removed": []
    },
-   "snapshot": "2026-12-30T12:46:31Z",
+   "snapshot": "2026-12-31T06:16:54Z",
    "source": "boe-estatal",
-   "started": "2026-12-31T05:15:44Z",
+   "started": "2027-01-01T05:17:24Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 7,
     "examples": [],
-    "held": 7661,
-    "method": "each norm's consolidated XML read again from the BOE (api/legislacion-consolidada/id/<id>, 1125 reads, 2.5 s apart), rendered by the repository's own builder (build/boe.py), and the text in force today compared with the files at the tip of main, git blob by git blob (byte for byte); a rotating sweep reads every held norm within 7 days (1089 of 7661 swept this check)",
+    "held": 7662,
+    "method": "each norm's consolidated XML read again from the BOE (api/legislacion-consolidada/id/<id>, 1131 reads, 2.5 s apart), rendered by the repository's own builder (build/boe.py), and the text in force today compared with the files at the tip of main, git blob by git blob (byte for byte); a rotating sweep reads every held norm within 7 days (1089 of 7662 swept this check)",
     "ok": true,
     "swept": 1089,
     "unread": 0,
-    "versions_checked": 1122,
+    "versions_checked": 1128,
     "versions_differ": 0
    }
   }
