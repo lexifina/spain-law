@@ -1,0 +1,1 @@
+Téngase en cuenta que, con fecha 19 de noviembre de 2026, se ha publicado el Real Decreto 1013/2026, de 18 de noviembre, por el que se fija el salario mínimo interprofesional para 2027, con efectos de 1 de enero de 2027. Ref. BOE-A-2026-24189
