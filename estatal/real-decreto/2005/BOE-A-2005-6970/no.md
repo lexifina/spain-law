@@ -1,0 +1,1 @@
+Con efectos de 1 de enero de 2027, esta norma pasa a denominarse "Real Decreto 424/2005, de 15 de abril, por el que se aprueba el Reglamento sobre las condiciones para la prestación de servicios de comunicaciones electrónicas y la protección de los usuarios", según establece la disposición final 1 del Real Decreto 1026/2026, de 18 de noviembre. Ref. BOE-A-2026-24190#df
