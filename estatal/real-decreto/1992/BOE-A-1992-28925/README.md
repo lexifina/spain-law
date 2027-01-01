@@ -146,6 +146,8 @@ Texto consolidado de carácter meramente informativo. Basado en datos de la Agen
 - [Artículo 61 quinquiesdecies](a61quinquiesdecies.md)
 - [Artículo 61 sexiesdecies](a6-4.md)
 - [Artículo 61 septiesdecies](a6-5.md)
+- [Capítulo X](cx.md)
+- [Artículo 61 octodecies](a6-8.md)
 - [Título IX](tix.md)
 - [Artículo 62](a62.md)
 - [Artículo 62 bis](a6-6.md)
@@ -196,3 +198,4 @@ Texto consolidado de carácter meramente informativo. Basado en datos de la Agen
 - [Disposición transitoria cuarta](dt.md)
 - [Disposición transitoria quinta](dt-2.md)
 - [Disposición transitoria sexta](dt-3.md)
+- [Disposición transitoria séptima](dt-4.md)
