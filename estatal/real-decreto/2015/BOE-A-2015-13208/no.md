@@ -1,0 +1,1 @@
+Norma derogada, con efectos desde el 1 de enero de 2027, excepto sus disposiciones adicionales cuarta, quinta, sexta, octava y novena y su disposición final 3, que seguirán vigentes hasta su aprobación en el reglamento correspondiente, por la disposición derogatoria única.1 del Real Decreto 611/2026, de 22 de julio. Ref. BOE-A-2026-16011#dd
