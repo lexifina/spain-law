@@ -100,7 +100,7 @@
 
 ![imagen](https://www.boe.es/datos/imagenes/disp/2026/23/1761_16563944_71.png)
 
-![imagen](https://www.boe.es/datos/imagenes/disp/2026/23/1761_16563944_72.png)
+![imagen](https://www.boe.es/datos/imagenes/disp/2026/301/1761_16563944_72.png)
 
 ![imagen](https://www.boe.es/datos/imagenes/disp/2026/23/1761_16563944_73.png)
 
@@ -123,6 +123,10 @@
 ![imagen](https://www.boe.es/datos/imagenes/disp/2026/23/1761_16563944_82.png)
 
 ![imagen](https://www.boe.es/datos/imagenes/disp/2026/23/1761_16563944_83.png)
+
+> Se modifica la clave 13 de la tabla L3.2, con efectos de 1 de enero de 2027, por el art. 2 de la Orden HAC/1309/2026, de 27 de noviembre. Ref. BOE-A-2026-25478
+
+> Esta modificación se aplicará por primera vez a los registros de facturación del libro registro de facturas recibidas remitidos a partir de 1 de enero de 2027, según establece la disposición final única.2 de la citada Orden.
 
 > Se sustituye por el que figura como Anexo V de la Orden HAC/27/2026, de 22 de enero, según establece su art. 4. Ref. BOE-A-2026-1761
 
