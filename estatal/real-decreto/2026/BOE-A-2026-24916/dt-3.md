@@ -1,0 +1,3 @@
+## Disposición transitoria tercera. Régimen transitorio de los centros de excelencia ya calificados con anterioridad a la entrada en vigor de este real decreto.
+
+Los centros cuya calificación como centro de excelencia e incorporación a la red estatal se hubiera producido con anterioridad a la entrada en vigor de este real decreto mantendrán dicha calificación durante el plazo previsto en su convocatoria, resolución, convenio o instrumento de financiación. En todo caso, deberán adecuarse a lo previsto en este real decreto en los términos y plazos que determine la disposición transitoria correspondiente o, en su defecto, en el plazo que establezca la convocatoria o el convenio de renovación.
