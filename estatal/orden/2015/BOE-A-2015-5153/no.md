@@ -1,0 +1,1 @@
+Esta norma pasa a denominarse, con efectos de 2 de enero de 2027, "Orden AAA/839/2015, de 29 de abril, por la que se establecen las bases reguladoras de la concesión de Premios Nacionales a Mujeres Rurales", según establece el art. único.1 de la Orden APA/1111/2026, de 7 de octubre. Ref. BOE-A-2026-22211
