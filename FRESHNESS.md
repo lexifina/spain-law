@@ -8,9 +8,9 @@ Cómo mide global-law lo actualizado que está cada país: [global-law FRESHNESS
 
 ### Legislación consolidada del BOE, normas estatales (datos abiertos) · `spain/national/acts`
 
-- Última lectura de la fuente oficial con cada norma de este repositorio comprobada frente a ella: **2027-01-01 06:07 UTC**.
-- Normas en este repositorio: 8 826; al día con la fuente: 8 770; modificadas en la fuente después de la versión de aquí: 56; ya no están en la fuente: 0.
-- Compared with the source in this read: 1 128 of the 8 826 acts held here; the others were not compared in this read (see the check's note).
-- Sin publicar: 87 (modificada en la fuente después de la versión de aquí: 24, la fuente aún no ha publicado su texto: 44, entra en vigor más tarde: 19); sin motivo: 0.
+- Última lectura de la fuente oficial con cada norma de este repositorio comprobada frente a ella: **2027-01-02 08:57 UTC**.
+- Normas en este repositorio: 8 832; al día con la fuente: 8 792; modificadas en la fuente después de la versión de aquí: 40; ya no están en la fuente: 0.
+- Compared with the source in this read: 1 114 of the 8 832 acts held here; the others were not compared in this read (see the check's note).
+- Sin publicar: 82 (modificada en la fuente después de la versión de aquí: 24, la fuente aún no ha publicado su texto: 44, entra en vigor más tarde: 14); sin motivo: 0.
 
 En detalle: [monitoring/](monitoring/README.md). Para programas: [data/checks/latest.json](data/checks/latest.json).
