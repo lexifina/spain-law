@@ -48,21 +48,29 @@ Adormidera: 100 gramos de semilla.
 
 Algodón: 5 kilogramos de semilla.
 
-Cáñamo: 1 kilogramo de semilla sin tratar de la variedad y 50 gramos de cada componente, en el caso de variedades híbridas.
+Cáñamo:
 
-Cártamo: 1 Kilogramo de semilla.
+a) Híbridos comerciales y variedades no híbridas: 1 kilogramo de semilla.
 
-Colza Hibrida y Asociaciones:
+b) Componentes hereditarios: 100 gramos de semilla de cada componente.
 
-a) Componentes hereditarios (líneas puras, polinizadores e híbridos simples fundacionales): 300 gramos.
+Cártamo: 1 kilogramo de semilla.
 
-b) Variedades comerciales híbridas y no híbridas: Un kilogramo
+Colza:
+
+a) Componentes hereditarios: sistema CMS: 350 gramos de semilla (B, Rf); 150 gramos al año (A) de semilla.
+
+b) Componentes hereditarios: sistema CMS: 350 g (B, C, R); 150 gramos al año (A) de semilla.
+
+c) Colza de primavera: 1 kilogramo de semilla.
+
+d) Colza de invierno: 1 kilogramo de semilla.
 
 Girasol:
 
-a) Componentes hereditarios (híbridos simples fundacionales, líneas androestériles «A» y líneas restauradoras «R»): 500 gramos
+a) Componentes hereditarios (híbridos simples fundacionales, líneas androestériles “A” y líneas restauradoras “R”): 500 gramos.
 
-b) Línea mantenedora «B»: 100 gramos de semilla, salvo cuando se utilice como polinizadora para la obtención de híbridos fundacionales, en cuyo caso deberán enviar 500 gr. de semilla.
+b) Línea mantenedora “B”: 100 gramos de semilla, salvo cuando se utilice como polinizadora para la obtención de híbridos fundacionales, en cuyo caso deberán enviar 500 gramos de semilla.
 
 c) Híbridos comerciales y variedades de fecundación libre: 2 kilogramos de semilla.
 
@@ -82,7 +90,7 @@ Algodón: 10 kilogramos de semilla.
 
 Cáñamo: 5 kilogramos de semilla.
 
-Cártamo: 12 kilogramos de semilla.
+Cártamo: 10 kilogramos de semilla.
 
 Colza y Asociaciones:
 
@@ -90,7 +98,7 @@ a) Variedades comerciales híbridas y no híbridas: 3 kilogramos de semilla.
 
 b) Asociaciones: 3 kilogramos de semilla, entregando separadamente, con tratamiento de color diferente, la variedad híbrida androestéril y el polinizador.
 
-Girasol: 5 kilogramos de semilla.
+Girasol: 3 kilogramos de semilla.
 
 Lino: 10 kilogramos de semilla.
 
@@ -100,15 +108,15 @@ Soja: 15 kilogramos de semilla.
 
 Adormidera: 1 de septiembre.
 
-Algodón: 1 de febrero.
+Algodón: 1 de febrero, salvo algodón ornamental: 15 de febrero.
 
 Cáñamo: 1 de marzo.
 
 Cártamo: 1 de enero.
 
-Colza: 15 de agosto.
+Colza: 10 de agosto.
 
-Girasol: 1 de enero.
+Girasol: 15 de enero.
 
 Lino: 1 de enero.
 
@@ -197,6 +205,8 @@ Especies que cumplen con las directrices de examen de la UPOV (2)
 > | Carthamus tinctorius L. | Cártamo. | TG/134/4 de 24.10.2023 |
 > | Papaver somniferum L. | Adormidera. | TG/166/4 de 9.4.2014 |
 > | (2) El texto de estas directrices puede consultarse en la web de la UPOV (www.upov.int)." |
+
+> Se modifican los apartados 3 y 4, con efectos de 2 de enero de 2027, por el art. único.4 del Orden APA/1272/2026, de 16 de noviembre. Ref. BOE-A-2026-24987
 
 > Se modifica el apartado 6, con efectos de 1 de enero de 2026, por el art. único.2 de la Orden APA/1331/2025, de 27 de octubre. Ref. BOE-A-2025-23683
 

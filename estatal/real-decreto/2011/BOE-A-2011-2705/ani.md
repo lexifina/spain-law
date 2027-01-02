@@ -28,47 +28,47 @@ Triticale: X Triticosecale Wittm.
 
 2. Fechas límite de presentación de solicitudes de inscripción.–Las fechas límite de presentación de las solicitudes para cada campaña serán las siguientes:
 
-Trigo blando de invierno: 1 de agosto.
+Trigo blando de invierno: 15 de agosto.
 
 Trigo blando de primavera: 15 de agosto.
 
-Trigo espelta: 1 de agosto.
+Trigo espelta: 15 de agosto.
 
 Trigo duro: 15 de agosto.
 
-Cebada de invierno: 1 de agosto.
+Cebada de invierno: 15 de agosto.
 
 Cebada de primavera: 15 de agosto.
 
-Avena de invierno: 1 de agosto.
+Avena de invierno: 15 de agosto.
 
 Avena de primavera: 15 de agosto.
 
-Centeno: 1 de agosto.
+Centeno: 15 de agosto.
 
-Triticale: 1 de agosto.
+Triticale: 15 de agosto.
 
 Arroz: 1 de enero.
 
-3. Material necesario para los ensayos.–Con objeto de llevar a cabo los ensayos y determinaciones que se prevén en el Reglamento General, deberá suministrarse en los almacenes del Instituto Nacional de Investigación y Tecnología Agraria y Alimentaría, situados en Avda. Padre Huidobro s/n en la carretera de La Coruña, Km 7,500 (28040 Madrid), el siguiente material para cada variedad solicitada:
+3. Material necesario para los ensayos.–Con objeto de llevar a cabo los ensayos y determinaciones que se prevén en el Reglamento General, deberá suministrarse en los almacenes del Instituto Nacional de Investigación y Tecnología Agraria y Alimentaría, situados en Avda. Padre Huidobro s/n en la carretera de La Coruña, km 7,500 (28040 Madrid), el siguiente material para cada variedad solicitada:
 
 Para ensayos de identificación (sólo el primer año, semilla sin tratar):
 
-Trigo blando de invierno y primavera, Trigo espelta y Trigo duro: 3 kilogramos de semilla y 240 espigas.
+Trigo blando de invierno y primavera, Trigo espelta y Trigo duro: 3 kilogramos de semilla y bajo petición 150 espigas.
 
-Cebada de invierno y primavera: 3 kilogramos de semilla y 240 espigas.
+Cebada de invierno y primavera: 3 kilogramos de semilla y bajo petición 150 espigas.
 
-Avena de invierno y primavera: 3 kilogramos de semilla y 240 espigas.
+Avena de invierno y primavera: 3 kilogramos de semilla y bajo petición 150 espigas.
 
 Centeno: 3 kilogramos de semilla.
 
-Triticale: 3 kilogramos de semilla y 240 espigas.
+Triticale: 3 kilogramos de semilla y bajo petición 150 espigas.
 
 Arroz:
 
-a) Componentes hereditarios (líneas puras e híbridos simples fundacionales): 1 Kg.
+a) Componentes hereditarios (líneas puras e híbridos simples fundacionales): 3 kg.
 
-b) Híbridos comerciales y variedades no hibridas: 3 Kgs.
+b) Híbridos comerciales y variedades no híbridas: 3 kg.
 
 Para ensayos de valor agronómico, semilla tratada (anualmente):
 
@@ -86,25 +86,25 @@ Arroz: 15 kilogramos de semilla.
 
 4. Fechas límite de entrega del material.–Las fechas límite de entrega del material para cada campaña y especie serán las siguientes:
 
-Trigo blando de invierno: 1 de septiembre.
+Trigo blando de invierno: 15 de septiembre.
 
 Trigo blando de primavera: 15 de septiembre.
 
-Trigo espelta: 1 de septiembre.
+Trigo espelta: 15 de septiembre.
 
 Trigo duro: 15 de septiembre.
 
-Cebada de invierno: 1 de septiembre.
+Cebada de invierno: 15 de septiembre.
 
 Cebada de primavera: 15 de septiembre.
 
-Avena de invierno: 1 de septiembre.
+Avena de invierno: 15 de septiembre.
 
 Avena de primavera: 15 de septiembre.
 
-Centeno: 1 de septiembre.
+Centeno: 15 de septiembre.
 
-Triticale: 1 de septiembre.
+Triticale: 15 de septiembre.
 
 Arroz: 1 de febrero.
 
@@ -229,6 +229,8 @@ Trigo: En el caso de las variedades pertenecientes a la especie trigo (Triticum 
 | OCVV n.º 24. | Gluma inferior: longitud del diente. |
 | OCVV n.º 25. | Gluma inferior: forma del diente. |
 | OCVV n.º 26. | Gluma inferior: área de pilosidad en superficie interna. |
+
+> Se modifican los apartados 2 a 4, con efectos de 2 de enero de 2027, por el art. único.1 del Orden APA/1272/2026, de 16 de noviembre. Ref. BOE-A-2026-24987
 
 > Se modifica el apartado 6 por el art. único.1 de la Orden APA/584/2026, de 29 de mayo. Ref. BOE-A-2026-12697
 

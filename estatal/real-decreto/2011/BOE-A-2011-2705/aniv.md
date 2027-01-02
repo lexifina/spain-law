@@ -66,15 +66,17 @@ Alfalfa: 1 de enero.
 
 Agrostis, Dactilo, Festucas, Grama de las Bermudas, Poa, Ray-Grass y Tréboles: 1 de junio.
 
-Altramuces, Alverjón, Esparceta, Garbanzo, Guisante forrajero, Habas forrajeras, Lentejas, Vezas, Yeros y Zulla: 1 de agosto.
+Altramuces, Alverjón, Esparceta, Garbanzo, Guisante forrajero, Habas forrajeras, Lentejas, Vezas, Yeros y Zulla: 15 de agosto.
 
-3. Material necesario para los ensayos.–Con objeto de llevar a cabo los ensayos y determinaciones que se prevén en el Reglamento General deberá suministrarse en los almacenes del Instituto Nacional de Investigación y Tecnología Agraria y Alimentaría, situados en Avda. Padre Huidobro s/n en la carretera de La Coruña, Km. 7’500 (28023 Madrid), el siguiente material para cada variedad solicitada, excepto el material de identificación de las especies de Garbanzo y Altramuces que entregarán en el Centro de Semillas del INIA, Plaza de España, sector 3, 41013 Sevilla.
+3. Material necesario para los ensayos.–Con objeto de llevar a cabo los ensayos y determinaciones que se prevén en el Reglamento General deberá suministrarse en los almacenes del Instituto Nacional de Investigación y Tecnología Agraria y Alimentaría, situados en Avda. Padre Huidobro s/n en la carretera de La Coruña, km 7,500 (28023 Madrid), el siguiente material para cada variedad solicitada, excepto el material de identificación de las especies de Garbanzo y Altramuces que entregarán en el Centro de Semillas del INIA, Plaza de España, sector 3, 41013 Sevilla.
 
 Para ensayos de identificación (sólo el primer año, semillas sin tratar):
 
 Alfalfa, Agrostis, Dactilo, Festucas, Grama de las Bermudas, Poa, Ray-Grass y Tréboles: 1 kilogramo de semilla.
 
-Altramuces, Garbanzos, Lentejas y Yeros: 5 kilogramos de semilla.
+Altramuces y Garbanzos: 5 kilogramos de semilla.
+
+Lentejas y Yeros: 3 kilogramos de semilla.
 
 Esparceta y Zulla: 2 kilogramos de semilla.
 
@@ -82,7 +84,7 @@ Alverjón, Vezas, Guisante forrajero y Habas forrajera: 3 kilogramos de semilla.
 
 Para ensayos de valor agronómico (anualmente, semilla tratada):
 
-Alfalfa, Agrostis, Dactilo, Festucas, Grama de las Bermudas, Poa, Ray-Grass y Tréboles: 2 Kilos de semilla.
+Alfalfa, Agrostis, Dactilo, Festucas, Grama de las Bermudas, Poa, Ray-Grass y Tréboles: 2 kilogramos de semilla.
 
 Esparceta, Yeros y Zulla: 15 kilogramos de semilla.
 
@@ -90,7 +92,7 @@ Altramuces, Alverjón, Garbanzos y Vezas: 25 kilogramos de semilla.
 
 Lentejas: 20 kilogramos de semilla.
 
-Guisante forrajero y Habas forrajeras: 40 kilogramos de semilla.
+Guisante forrajero y Habas forrajeras: 25 kilogramos de semilla.
 
 4. Fechas límite de entrega del material.–Las fechas límite de entrega de material para cada campaña y especie serán las siguientes:
 
@@ -98,7 +100,7 @@ Alfalfa: 1 de febrero.
 
 Agrostis, Dactilo, Festucas, Grama de las Bermudas y Poa, Tréboles y Ray-Grass: 1 de julio.
 
-Altramuces, Esparceta, Garbanzos, Guisante forrajero, Habas forrajeras, Alverjón, Lentejas, Vezas, Yeros y Zulla: 1 de septiembre.
+Altramuces, Esparceta, Garbanzos, Guisante forrajero, Habas forrajeras, Alverjón, Lentejas, Vezas, Yeros y Zulla: 15 de septiembre.
 
 5. Criterios de evaluación.–Los estudios más importantes a llevar a cabo para determinar el valor agronómico o de utilización, se referirán fundamentalmente al:
 
@@ -164,47 +166,7 @@ Especies que cumplen con las directrices de examen de la UPOV (2)
 | Trifolium subterraneum L. | Trébol subterráneo. | TG/170/3 de 4.4.2001. |
 | (2) El texto de estas directrices puede consultarse en la web de la UPOV (www.upov.int). |
 
-> Téngase en cuenta que esta actualización del apartado 6, establecida por el art. único.1 de la Orden APA/1331/2025, de 27 de octubre, Ref. BOE-A-2025-23683, entra en vigor el 1 de enero de 2026, según determina su disposición final 2.
-
-> Redacción anterior:
-
-> "6. Protocolos para los exámenes de distinción, homogeneidad y estabilidad.
-
-> Aquellas variedades de las especies que se citan a continuación, que, con anterioridad al 1 de enero de 2023, hayan iniciado los exámenes oficiales para su admisión en el Registro de Variedades Comerciales, podrán ser aceptadas si cumplen las disposiciones establecidas en estos Protocolos de examen o, en su caso, en los Protocolos de examen que se encontraban en vigor al iniciarse el examen técnico.
-
-> Especies que cumplen con los protocolos de examen de la OCVV (1):
-
-> | Nombre científico | Denominación común | Protocolo |
-> | --- | --- | --- |
-> | Dactylis glomerata L. | Dactilo. | TP 31/1 de 25.3.2021 |
-> | Festuca arundinacea Schreb. | Festuca alta. | TP 39/1 de 1.10.2015 |
-> | Festuca pratensis Huds. | Festuca pratense. | TP 39/1 de 1.10.2015 |
-> | Festuca rubra L. | Festuca roja. | TP 67/1 de 23.6.2011 |
-> | Lolium × hybridum Hausskn. | Ray-grass híbrido. | TP 4/2 de 19.3.2019 |
-> | Lolium multiflorum Lam. | Ballico de Italia o Ray-grass italiano. | TP 4/2 de 19.3.2019 |
-> | Lolium perenne L. | Ray-grass inglés. | TP 4/2 de 19.3.2019 |
-> | Medicago sativa L. | Alfalfa; Mielga. | TP 6/1 de 22.12.2021 |
-> | Pisum sativum L. (partim) | Guisante forrajero. | TP 7/2 rev.3 corr.de 16.3.2020 |
-> | Poa pratensis L. | Poa de los prados. | TP 33/1 de 15.3.2017 |
-> | Trifolium pratense L. | Trébol violeta. | TP 5/1 de 22.12.2021 |
-> | Vicia faba L. (partim) | Haba. | TP 8/1 de 19.3.2019 |
-> | Vicia sativa L. | Veza común. | TP 32/1 de 19.4.2016 |
-
-> (1) El texto de estos protocolos puede consultarse en la web de la OCVV (www.cpvo.europa.eu).
-
-> Especies que cumplen con las directrices de examen de la UPOV (2):
-
-> | Nombre científico | Denominación común | Protocolo |
-> | --- | --- | --- |
-> | Agrostis capillaris L. | Agróstide común. | TG/30/6 de 12.10.1990 |
-> | Agrostis stolonifera L. | Agróstide estolonífera. | TG/30/6 de 12.10.1990 |
-> | Lupinus albus L. | Altramuz blanco. | TG/66/4 de 31.3.2004 |
-> | Lupinus angustifolius L. | Altramuz azul. | TG/66/4 de 31.3.2004 |
-> | Lupinus luteus L. | Altramuz amarillo. | TG/66/4 de 31.3.2004 |
-> | Trifolium repens L. | Trébol blanco. | TG/38/7 de 9.4.2003 |
-> | Trifolium subterraneum L. | Trébol subterráneo. | TG/170/3 de 4.4.2001 |
-
-> (2) El texto de estas directrices puede consultarse en la web de la UPOV (www.upov.int)."
+> Se modifican los apartados 2 a 4, con efectos de 2 de enero de 2027, por el art. único.3 del Orden APA/1272/2026, de 16 de noviembre. Ref. BOE-A-2026-24987
 
 > Se modifica el apartado 6, con efectos de 1 de enero de 2026, por el art. único.1 de la Orden APA/1331/2025, de 27 de octubre. Ref. BOE-A-2025-23683
 

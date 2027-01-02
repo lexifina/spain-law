@@ -208,41 +208,55 @@ Todos los híbridos de las especies y grupos enumerados supra.
 
 2. Fechas límite de presentación de solicitudes de inscripción.–Las fechas límite de presentación de las solicitudes para cada campaña serán las siguientes:
 
-1 de enero: Espárrago, maíz dulce y maíz para palomitas.
+1 de enero: Berenjena, espárrago, melón, pepino y pepinillo.
 
-1 de febrero: Berenjena y judías.
+15 de enero: maíz dulce y maíz para palomitas.
 
-1 de marzo: Acelga, achicoria industrial y silvestre, apio, borraja, bróculi, calabacín, calabaza, cardo, col Bruselas, col Milán, col forrajera o berza, col repollo chino, coliflor, colinabo, colirrábano, endivia, escarola, hinojo, lombarda, rábano y rabanito, remolacha de mesa, repollo, salsifí, zanahoria, híbridos interespecíficos del género Cucúrbita,
+1 de febrero: Calabacín, calabaza, judías, híbridos interespecíficos del género Cucúrbita.
 
-1 de abril: Nabo, perejil y espinaca.
+1 de marzo: Col Bruselas, col Milán, col forrajera o berza, lombarda, repollo.
 
-1 de mayo: Alcachofa.
+1 de abril: Apio y apionabo, rábano y rabanito, tomate (verano), tomate peludo, zanahoria, híbridos interespecíficos del género Lycopersicon.
 
-1 de junio: Cebolla temprana, cebolleta, cebollino, híbridos inter-específicos del género lycopersicon, lechuga, melón, perifollo, pepino, pimiento y tomate.
+1 de mayo: Alcachofa, bróculi, cardo, col repollo chino, coliflor, colinabo, endivia, escarola, espinaca, nabo, perejil, perifollo.
 
-1 de agosto: Ajo, guisante y haba.
+31 de mayo: cebolla, cebolleta, cebollino, chalota.
 
-1 de noviembre: Cebolla tardía, chirivía, lechuga, melón, pepino, pimiento, puerro, sandía y tomate.
+1 de junio: Chalota (material vegetativo), pimiento (material vegetativo y otoño), puerro, tomate cereza.
 
-3. Material necesario para ensayos (semilla sin tratar, envío sólo primer año excepto ajo). Los componentes hereditarios, se estudiaran previa solicitud.
+1 de agosto: Ajo
 
-Acelga: 200 gramos.
+15 de agosto: guisante, haba.
 
-Achicorias: 100 gramos.
+1 de noviembre: Lechuga, tomate (material vegetativo), tomate (primavera) indet.
 
-Ajo: 75 cabezas.
+30 de diciembre: Alcachofa (material vegetativo).
 
-Alcachofa: 60 gramos o 120 zuecas.
+31 de diciembre: Sandía.
 
-Apio: 15 gramos.
+3. Material necesario para ensayos (semilla sin tratar, envío sólo primer año excepto ajo). Los componentes hereditarios, se estudiarán previa solicitud.
+
+Acelga: 100 gramos o 5.000 semillas.
+
+Achicorias: 50 gramos o 5.000 semillas.
+
+Ajo: 70 cabezas saneadas cada año de ensayo.
+
+Alcachofa: 100 gramos o 1.500 semillas.
+
+Alcachofa (material vegetativo): 60 plantas.
+
+Apio y apionabo: 60 gramos o 15.000 semillas.
 
 Berenjena: 20 gramos.
 
-Borraja: 250 gramos.
+Borraja: 40 gramos o 2.000 semillas.
 
-Bróculi: 60 gramos.
+Bróculi: 25 gramos o 5.000 semillas.
 
 Calabaza: 800 gramos.
+
+Calabaza de cidra: 600 gramos.
 
 Calabaza de peregrino: 800 gramos.
 
@@ -250,45 +264,49 @@ Calabaza moscada: 800 gramos.
 
 Calabacín: 600 gramos.
 
-Cardo: 100 gramos.
+Cardo: 100 gramos o 1.500 semillas.
 
-Cebolla: 100 gramos.
+Cebolla: 100 gramos o 1.500 semillas.
 
-Cebolleta: 100 gramos.
+Cebolleta: 100 gramos o 1.500 semillas.
 
-Cebollino: 100 gramos.
+Cebollino: 100 gramos o 1.500 semillas.
+
+Chalota: 100 gramos o 1.500 semillas.
+
+Chalota (material vegetativo): 100 bulbillos.
 
 Chirivía: 50 gramos.
 
-Col de Bruselas: 60 gramos.
+Col de Bruselas: 40 gramos.
 
-Col de Milán: 60 gramos.
+Col de Milán: 40 gramos.
 
-Col forrajera o berza: 60 gramos.
+Col forrajera o berza: 40 gramos.
 
-Col repollo chino: 60 gramos.
+Col repollo chino: 50 gramos o 5.000 semillas.
 
-Coliflor: 60 gramos.
+Coliflor: 50 gramos o 5.000 semillas.
 
-Colinabo: 60 gramos.
+Colinabo: 40 gramos.
 
-Colirrábano: 60 gramos.
+Colirrábano: 40 gramos.
 
-Endivia: 60 gramos.
+Endivia: 50 gramos o 5.000 semillas.
 
-Escarola: 50 gramos.
+Escarola: 20 gramos o 5.000 semillas.
 
-Espárrago: 125 gramos de semilla.
+Espárrago: 100 gramos.
 
-Espinaca: 300 gramos.
+Espinaca: 200 gramos o 15.000 semillas.
 
-Guisante.: 3 kilogramos.
+Guisante: 3 kilogramos.
 
 Habas: 3 kilogramos.
 
-Híbridos ínter-específicos del Género Cucúrbita: 800 gramos.
+Híbridos interespecíficos del Género Cucúrbita: 800 gramos.
 
-Híbridos ínter-específicos del Género Lycopersicon: 20 gramos.
+Híbridos interespecíficos del Género Lycopersicon: 20 gramos o 5.000 semillas.
 
 Hinojo: 50 gramos.
 
@@ -296,59 +314,89 @@ Judías: 3 kilogramos.
 
 Judías escarlata: 5 kilogramos.
 
-Lechuga: 70 gramos.
+Lechuga: 30 gramos o 14.000 semillas.
 
-Lombarda: 60 gramos.
+Lombarda: 40 gramos.
 
 Melón: 150 gramos.
 
-Nabo: 300 gramos.
+Nabo: 40 gramos.
 
-Maíz dulce y palomitas: 500 gramos, para híbridos y componentes hereditarios.
+Maíz dulce y palomitas: 5.000 semillas, para híbridos y componentes hereditarios.
 
-Pepino: 70 gramos.
+Pepino y pepinillo: 50 plantas.
 
 Perejil: 25 gramos.
 
-Perifollo: 50 gramos..
+Perifollo: 50 gramos o 5.000 semillas.
 
-Pimiento: 45 gramos.
+Pimiento: 25 gramos o 3.000 semillas.
 
-Puerro: 50 gramos.
+Pimiento (material vegetativo): 40 plantas.
 
-Rábano y rabanito: 150 gramos.
+Puerro: 100 gramos.
 
-Remolacha de mesa: 200 gramos.
+Puerro (material vegetativo): 75 plantas.
 
-Repollo: 60 gramos.
+Rábano y rabanito: 50 gramos o 10.000 semillas.
+
+Remolacha de mesa: 100 gramos o 8.000 semillas.
+
+Repollo: 40 gramos.
 
 Salsifí blanco: 50 gramos.
 
 Salsifí negro o escorzonera: 50 gramos.
 
-Sandía: 150 gramos.
+Sandía: 1.800 semillas sin tratar.
 
-Tomate: 20 gramos.
+Tomate: 20 gramos o 5.000 semillas.
 
-Zanahoria: 50 gramos.
+Tomate (material vegetativo): 40 plantas.
+
+Zanahoria: 20 gramos o 5.000 semillas.
 
 4. Fechas límite de entrega del material.–Las fechas límite de entrega de material para cada campaña y especie serán las siguientes:
 
-1 de febrero: Espárrago, maíz dulce y maíz para palomitas
+31 de enero: Sandía.
 
-1 de marzo: Berenjena y judías.
+1 de febrero: Berenjena, espárrago, melón.
 
-1 de abril: Acelga, achicoria industrial y silvestre, apio, borraja, bróculi, calabacín, calabaza, cardo, col Bruselas, col Milán, col forrajera o berza, col repollo chino, coliflor, colinabo, colirrábano, endivia, escarola, hinojo, lombarda, rábano y rabanito, remolacha de mesa, repollo, salsifí, zanahoria, híbridos interespecíficos del género Cucúrbita.
+15 de febrero: maíz dulce y maíz para palomitas.
 
-1 de mayo: Nabo, perejil y espinaca.
+1 de marzo: Calabacín, calabaza, judías, híbridos interespecíficos del género Cucúrbita.
 
-1 de junio: Alcachofa.
+1 de abril: col Bruselas, col Milán, col forrajera o berza, lombarda, repollo.
 
-1 de julio: Cebolla temprana, cebolleta, cebollino, híbridos inter-específicos del género lycopersicon, lechuga, melón, perifollo, pepino, pimiento y tomate.
+1 al 15 de abril: pepino y pepinillo.
 
-1 de septiembre: Ajo, guisante y haba.
+15 de abril al 1 de mayo: tomate (material vegetativo).
 
-1 de diciembre: Cebolla tardía, chirivía, lechuga, melón, pepino, pimiento, puerro, sandía y tomate.
+1 de mayo: Apio y apionabo, rábano y rabanito, tomate (verano), tomate peludo, zanahoria, híbridos interespecíficos del género lycopersicon.
+
+15 al 30 de mayo: alcachofa (material vegetativo).
+
+1 de junio: Endivia, escarola.
+
+30 de junio: cebolla, cebolleta, cebollino, chalota.
+
+1 de julio: alcachofa, pimiento (otoño), puerro, tomate cereza.
+
+1 al 7 de julio: pimiento (material vegetativo).
+
+30 de julio: cardo.
+
+1 de agosto: bróculi, col repollo chino, coliflor, colinabo, nabo, perejil, perifollo.
+
+15 de agosto: Espinaca.
+
+1 de septiembre: Acelga, achicoria industrial y silvestre, ajo, borraja, hinojo, remolacha de mesa, salsifí.
+
+15 de septiembre: Guisante, haba.
+
+25 al 30 de septiembre: puerro (material vegetativo).
+
+1 de diciembre: Lechuga, pimiento (primavera), tomate (primavera) indet.
 
 5. Protocolos para los exámenes de distinción, homogeneidad y estabilidad.
 
@@ -416,6 +464,8 @@ Especies que cumplen con las directrices de examen de la UPOV(2):
 | Nombre científico | Denominación común | Protocolo |
 | --- | --- | --- |
 | Brassica rapa L. var. rapa | Nabo. | TG/37/11 de 23 de septiembre de 2022. |
+
+> Se modifican los apartados 2 a 4, con efectos de 2 de enero de 2027, por el art. único.5 del Orden APA/1272/2026, de 16 de noviembre. Ref. BOE-A-2026-24987
 
 > Se modifican los apartados 1 y 5 por el art. único.2 de la Orden APA/584/2026, de 29 de mayo. Ref. BOE-A-2026-12697
 

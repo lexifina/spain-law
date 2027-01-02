@@ -4,19 +4,21 @@
 
 1. Ámbito de aplicación.–El ámbito de aplicación de este Reglamento comprende todas las especies con variedades cultivadas del género botánico «Vitis», así como sus híbridos interespecíficos e intervarietales.
 
-2. Fecha límite de presentación de solicitudes de inscripción.–La fecha límite de presentación de las solicitudes para cada campaña será, para cualquier variedad, el 1 de diciembre.
+2. Fecha límite de presentación de solicitudes de inscripción.–La fecha límite de presentación de las solicitudes para cada campaña será, para cualquier variedad, el 31 de diciembre.
 
 3. Material necesario para los ensayos.
 
-15 barbados, en el caso de patrones.
+Patrones: 10 barbados enraizados de un año de edad, que no provengan de material herbáceo.
 
-15 plantas injertos sobre patrón 110 Richter, en el caso de variedades viníferas o de mesa.
+Variedades viníferas o de mesa: 10 plantas enraizadas de un año de edad, injertadas sobre patrón 110 Ritcher, que no provengan de material herbáceo.
+
+Debido al riesgo de variación somaclonal, no se aceptarán plantas resultantes de tejido meristemático.
 
 Este material tendrá un vigor adecuado que asegure su viabilidad y deberá cumplir las siguientes condiciones:
 
 Sanidad:
 
-Plantas visiblemente sanas y libres de enfermedades trasmisibles
+Plantas visiblemente sanas y libres de enfermedades trasmisibles.
 
 Acompañadas de un certificado de análisis serológico de laboratorio autorizado, con resultado negativo para las virosis fijadas en el Reglamento Técnico de control y certificación de plantas de vivero de vid para la categoría certificada.
 
@@ -26,7 +28,7 @@ No habrá sido objeto de tratamiento químico no autorizado. Si ha sido tratada 
 
 No provendrá directamente de un tratamiento de termoterapia salvo que se haya sometido a una comprobación previa de adecuación con el material original.
 
-Método de producción: El material de la muestra no se habrá obtenido mediante la técnica «in vitro».
+Método de producción: El material de la muestra no se habrá obtenido mediante la técnica “in vitro”.
 
 Etiquetado: El conjunto de una muestra deberá ir precintada en su conjunto o en caso contrario de forma individual, y portando una etiqueta identificativa con los siguientes datos:
 
@@ -40,7 +42,7 @@ Clon, en su caso.
 
 Importaciones: El material procedente de otro país, deberá cumplir con todas las formalidades aduaneras y fitosanitarias en vigor.
 
-4. Fecha límite de entrega del material.–La fecha límite de entrega de material será entre el día 10 de enero y 10 febrero de cada año.
+4. Fecha límite de entrega del material.–La fecha límite de entrega de material será entre el día 1 de febrero y 15 de marzo de cada año.
 
 5. Criterios de evaluación.–La duración del ensayo será de al menos dos períodos de fructificación en ciclos independientes de cultivo.
 
@@ -59,6 +61,8 @@ Especies que cumplen con los protocolos de examen de la OCVV:
 | Vitis vinifera L. | Vid | TP/50/2 de 1.1.2008 |
 
 1 El texto de estos protocolos puede consultarse en la web de la OCVV (www.cpvo.europa.eu).
+
+> Se modifican los apartados 2 a 4, con efectos de 2 de enero de 2027, por el art. único.6 del Orden APA/1272/2026, de 16 de noviembre. Ref. BOE-A-2026-24987
 
 > Se modifica el apartado 6 por el art. único.3 de la Orden AAA/1772/2012, de 2 de agosto. Ref. BOE-A-2012-10691.
 
