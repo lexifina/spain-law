@@ -1,0 +1,3 @@
+## Disposición adicional segunda. Registro de animales de compañía adscritos a los ministerios de Defensa e Interior.
+
+El presente real decreto será de aplicación a los perros adscritos a los ministerios de Defensa e Interior, salvo lo dispuesto en los apartados 1 y 2 del artículo 4, pudiendo registrar la información mínima del anexo I en los registros propios que se hayan desarrollado conforme a su normativa específica. No obstante, se facilitará la información que sea necesaria al Ministerio de Derechos Sociales, Consumo y Agenda 2030 a efectos de cumplir con lo dispuesto en el artículo 24 del Reglamento (UE) 2026/1818 del Parlamento Europeo y del Consejo, de 17 de junio de 2026.
