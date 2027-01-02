@@ -1,0 +1,17 @@
+## Disposición adicional cuarta. Acreditación del reconocimiento del grado de discapacidad al que se refiere el artículo 4.2 del texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social.
+
+1. El reconocimiento del grado de discapacidad igual o superior al 33 por ciento al que se refiere el párrafo primero del artículo 4.2 del texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, se acreditará mediante resolución, certificado o tarjeta acreditativa expedidos por el Instituto de Mayores y Servicios Sociales (IMSERSO) u órgano competente de la comunidad autónoma correspondiente, de conformidad con lo dispuesto en el Real Decreto 888/2022, de 18 de octubre, por el que se establece el procedimiento para el reconocimiento, declaración y calificación del grado de discapacidad.
+
+2. A los efectos de lo dispuesto en el párrafo segundo del artículo 4.2 y en el párrafo segundo del artículo 35.1 del texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, la equiparación legalmente establecida con un grado de discapacidad igual al 33 por ciento de las personas pensionistas de la Seguridad Social que tengan reconocida una pensión de incapacidad permanente en el grado de total, absoluta o gran incapacidad y las personas pensionistas de clases pasivas que tengan reconocida una pensión de jubilación o de retiro por incapacidad permanente para el servicio o inutilidad, se acreditará, respectivamente, por los siguientes medios:
+
+a) Resolución del Instituto Nacional de la Seguridad Social o del Instituto Social de la Marina por la que se reconozca la condición de pensionista por incapacidad permanente en grado total, absoluta o gran incapacidad.
+
+b) Resolución de la persona titular del órgano competente del Ministerio de Inclusión, Seguridad Social y Migraciones, o del Ministerio u organismo público que anteriormente tuviera atribuidas estas competencias, reconociendo una pensión de jubilación o de retiro por incapacidad permanente para el servicio o inutilidad.
+
+Las citadas resoluciones contendrán expresamente la mención a que estas personas pensionistas gozan, a los efectos previstos en el párrafo segundo del artículo 4.2 y en el párrafo segundo del artículo 35.1 del texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, de la consideración oficial de personas con discapacidad.
+
+En el caso de aquellas resoluciones emitidas con anterioridad a la entrada en vigor de esta disposición, estas serán suficientes para acreditar la equiparación legal, aun no incluyendo expresamente la citada mención.
+
+En los supuestos de equiparación legal no será exigible resolución, certificado o tarjeta acreditativa emitidos por el IMSERSO u órgano competente de la comunidad autónoma correspondiente para acreditar el grado de discapacidad igual al 33 por ciento.
+
+3. Sin perjuicio de lo anterior, las personas pensionistas a las que se refiere el apartado anterior podrán solicitar del órgano competente del IMSERSO o de la comunidad autónoma correspondiente, el reconocimiento de un grado de discapacidad superior al 33 por ciento mediante el procedimiento de valoración del grado de discapacidad establecido por el Real Decreto 888/2022, de 18 de octubre. La equiparación legalmente establecida se mantendrá incluso en aquellos casos en los que, habiéndose sometido al mencionado procedimiento, este no alcanzase el 33 por ciento.
