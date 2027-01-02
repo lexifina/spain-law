@@ -1,0 +1,5 @@
+## Disposición transitoria cuarta. Régimen jurídico hasta la puesta en funcionamiento de los registros electrónicos establecidos en el artículo 13.2.
+
+Hasta la puesta en funcionamiento de los registros electrónicos establecidos en el artículo 13, apartado 2, seguirá aplicando lo dispuesto en la Orden TEC/544/2019, de 25 de abril, por la que se constituye y regula el registro unificado sobre certificados y centros de formación de gases fluorados, para la información que deba ser registrada en los registros establecidos en el artículo 13, apartado 2, letras a) y b), de conformidad con lo dispuesto en los artículos 6, apartado 5, y artículo 9, apartado 1 sin perjuicio de que sea necesaria alguna modificación técnica de dicho registro para tal fin.
+
+Adicionalmente, los operadores sujetos a la obligación de registrar información conforme los registros establecidos en el artículo 13, apartado 2. letras c), d) y e), deberán conservar la información hasta la puesta en funcionamiento de dichos registros. Una vez estén funcionando dichos registros, esta información deberá ser volcada en un periodo máximo de tres meses.

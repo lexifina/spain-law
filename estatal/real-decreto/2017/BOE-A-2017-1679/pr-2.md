@@ -1,0 +1,1 @@
+Norma derogada, con efectos de 2 enero de 2027, excepto el art. 9.8 en los términos establecidos en la disposición transitoria quinta, por la disposición derogatoria única del Real Decreto 1066/2026, de 26 de noviembre. Ref. BOE-A-2026-24928#dd
